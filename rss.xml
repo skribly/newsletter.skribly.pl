@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 26 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Skribly AI News: Olmicro Models and GitHub Updates</title><link>https://newsletter.skribly.pl/issues/0019-daily-2026-12-01/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0019-daily-2026-12-01/</guid><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><category>Research</category><category>Agents</category><category>Tools</category><description>This edition covers new open hybrid models from Ai2, updates to Claude Code, and tool changes for GitHub Copilot.</description><content:encoded><![CDATA[<p>This edition covers new open hybrid models from Ai2, updates to Claude Code, and tool changes for GitHub Copilot.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Skribly AI News: Olmicro Models and GitHub Updates</h2>
+<h3>Introducing Olmicro: Small, efficient hybrid models built in the open</h3>
+<p>Olmicro is a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. They are released with intermediate checkpoints, training code, and evaluations to help researchers study how language models learn on modest compute.</p>
+<p>Source: <a href="https://allenai.org/blog/olmicro">Ai2 Blog: Introducing Olmicro: Small, efficient hybrid models built in the open</a></p>
+<h2>In brief</h2>
+<h3>Claude Code v2.1.333 Released</h3>
+<p>The latest release adds support for REVIEW.md files to local code reviews, allowing them to follow the root configuration on your repository&#39;s default branch. It also introduces the ability for Claude to stop one running agent in a workflow while others continue.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333">Claude Code releases: v2.1.333</a></p>
+<h3>Claude Opus 4.8 (fast) deprecated on GitHub</h3>
+<p>As of November 30, 2026, Claude Opus 4.8 (fast) has been deprecated across all GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions.</p>
+<p>Source: <a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026">GitHub Changelog: Claude Opus 4.8 (fast) deprecated on November 30, 2026</a></p>
+<h3>Automation and updates in GitHub Copilot for JetBrains</h3>
+<p>A new update brings automation, additional model options, and expanded change review to GitHub Copilot for JetBrains. It also improves settings navigation and chat session reliability.</p>
+<p>Source: <a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains">GitHub Changelog: Automation and more in GitHub Copilot for JetBrains</a></p>
+<h3>npm batch approval releases for staged packages</h3>
+<p>npm&#39;s Staged Publishing Plans now let package maintainers bundle multiple staged versions into a single grouped batch. These can be released together under one two-factor authentication approval.</p>
+<p>Source: <a href="https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages">GitHub Changelog: npm batch approval releases for staged packages</a></p>
+<h3>Stress testing how AI models unlearn</h3>
+<p>A controlled Microsoft Research study investigated whether information is truly gone when AI models forget. Researchers found a different picture when changing questions and using strategic prompts.</p>
+<p>Source: <a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Microsoft Research Blog: Forgotten, or just hidden? Stress testing how AI models unlearn</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0019-daily-2026-12-01/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>Nemotron 3.5 Parse: Open Data and Faster Inference</title><link>https://newsletter.skribly.pl/issues/0018-daily-2026-11-26/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0018-daily-2026-11-26/</guid><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Agents</category><category>Research</category><category>Tools</category><description>The latest update on Nemotron 3.5 Parse highlights advances in open data, fine-tuning, and faster inference.</description><content:encoded><![CDATA[<p>The latest update on Nemotron 3.5 Parse highlights advances in open data, fine-tuning, and faster inference.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>Nemotron 3.5 Parse: Open Data and Faster Inference</h2>

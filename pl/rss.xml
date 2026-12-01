@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Thu, 26 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Skribly AI News: Modele Olmicro i Aktualizacje GitHub</title><link>https://newsletter.skribly.pl/pl/wydania/0019-daily-2026-12-01/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0019-daily-2026-12-01/</guid><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><category>Badania</category><category>Agenci</category><category>Narzędzia</category><description>To wydanie omawia nowe otwarte modele hybrydowe od Ai2, aktualizacje Claude Code oraz zmiany narzędziowe w GitHub Copilot.</description><content:encoded><![CDATA[<p>To wydanie omawia nowe otwarte modele hybrydowe od Ai2, aktualizacje Claude Code oraz zmiany narzędziowe w GitHub Copilot.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Skribly AI News: Modele Olmicro i Aktualizacje GitHub</h2>
+<h3>Przedstawiamy Olmicro: małe i wydajne modele hybrydowe tworzone otwarcie</h3>
+<p>Olmicro to zestaw pięciu w pełni otwartych bazowych modeli językowych o rozmiarach od 275 milionów do 2,7 miliarda parametrów. Zostały one wydane wraz z pośrednimi punktami kontrolnymi, kodem treningowym i ewaluacjami, aby badacze mogli analizować proces uczenia się modeli na skromniejszym sprzęcie.</p>
+<p>Źródło: <a href="https://allenai.org/blog/olmicro">Ai2 Blog: Introducing Olmicro: Small, efficient hybrid models built in the open</a></p>
+<h2>W skrócie</h2>
+<h3>Wydano Claude Code v2.1.333</h3>
+<p>Najnowsza wersja dodaje obsługę plików REVIEW.md do lokalnych przeglądów kodu, dzięki czemu mogą one podążać za główną konfiguracją w domyślnej gałęzi repozytorium. Wprowadza ona również możliwość zatrzymania przez Claude jednego działającego agenta w ramach przepływu pracy, podczas gdy pozostałe kontynuują działanie.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333">Claude Code releases: v2.1.333</a></p>
+<h3>Claude Opus 4.8 (fast) wycofany na GitHubie</h3>
+<p>Od 30 listopada 2026 roku model Claude Opus 4.8 (fast) został wycofany we wszystkich doświadczeniach GitHub Copilot, w tym w Copilot Chat, edycjach w tekście, trybach zapytania i agenta oraz autouzupełnianiu kodu.</p>
+<p>Źródło: <a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026">GitHub Changelog: Claude Opus 4.8 (fast) deprecated on November 30, 2026</a></p>
+<h3>Automatyzacja i aktualizacje w GitHub Copilot dla JetBrains</h3>
+<p>Nowa aktualizacja wnosi automatyzację, dodatkowe opcje modeli oraz rozszerzony przegląd zmian do narzędzia GitHub Copilot dla JetBrains. Poprawia ona również nawigację w ustawieniach oraz niezawodność sesji czatu.</p>
+<p>Źródło: <a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains">GitHub Changelog: Automation and more in GitHub Copilot for JetBrains</a></p>
+<h3>Grupowe zatwierdzanie wydań npm dla pakietów wstępnych</h3>
+<p>Plany publikacji wstępnej npm pozwalają teraz utrzymującym pakiety łączyć wiele przygotowanych wersji w jedną grupową partię. Mogą one zostać wydane razem w ramach jednego zatwierdzenia uwierzytelniania dwuskładnikowego.</p>
+<p>Źródło: <a href="https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages">GitHub Changelog: npm batch approval releases for staged packages</a></p>
+<h3>Testy stresowe oduczenia modeli sztucznej inteligencji</h3>
+<p>Kontrolowane badania Microsoft Research sprawdzały, czy informacje faktycznie znikają, gdy modele sztucznej inteligencji zapominają. Badacze uzyskali inny obraz sytuacji po zmianie pytań i zastosowaniu strategicznych promptów.</p>
+<p>Źródło: <a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Microsoft Research Blog: Forgotten, or just hidden? Stress testing how AI models unlearn</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0019-daily-2026-12-01/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Nemotron 3.5 Parse: otwarte dane i szybsza inferencja</title><link>https://newsletter.skribly.pl/pl/wydania/0018-daily-2026-11-26/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0018-daily-2026-11-26/</guid><pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Agenci</category><category>Badania</category><category>Narzędzia</category><description>Nowa publikacja o Nemotron 3.5 Parse skupia się na otwartych danych, fine-tuningu oraz szybszym wnioskowaniu.</description><content:encoded><![CDATA[<p>Nowa publikacja o Nemotron 3.5 Parse skupia się na otwartych danych, fine-tuningu oraz szybszym wnioskowaniu.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Nemotron 3.5 Parse: otwarte dane i szybsza inferencja</h2>
