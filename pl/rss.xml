@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Nowe wagi otwarte i narzedzia dla deweloperow</title><link>https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Badania</category><category>Agenci</category><category>Narzędzia</category><description>To wydanie omawia wydanie duzych modeli z otwartymi wagami, aktualizacje agentow kodujacych oraz nowe funkcje terminala.</description><content:encoded><![CDATA[<p>To wydanie omawia wydanie duzych modeli z otwartymi wagami, aktualizacje agentow kodujacych oraz nowe funkcje terminala.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Nowe wagi otwarte i narzedzia dla deweloperow</h2>
+<h3>Transformers w wersji 5.25.0 dodaje Ergo</h3>
+<p>Transformers w wersji 5.25.0 wprowadza Ergo, czolowy model z otwartymi wagami przeznaczony do inzynierii oprogramowania i przeplywow pracy agentow. Ergo to model typu mixture-of-experts posiadajacy 1,1 biliona parametrow, stworzony do wydajnej obslugi zlozonych, dlugotrwalych zadan.</p>
+<p>Źródło: <a href="https://github.com/huggingface/transformers/releases/tag/v5.25.0">Transformers releases: Release v5.25.0</a></p>
+<h2>W skrócie</h2>
+<h3>Przedstawiamy DR Tulu 2</h3>
+<p>DR Tulu 2 to w pelni otwarty agent glebokich badan majacy 4 miliardy parametrow. Zostal zszkolony w calosci w symulowanych srodowiskach wyszukiwania zbudowanych przy uzyciu frameworka DR-Anything.</p>
+<p>Źródło: <a href="https://allenai.org/blog/dr-tulu2">Ai2 Blog: Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</a></p>
+<h3>OpenAI Codex 0.173.0</h3>
+<p>Najnowsze wydanie dodaje niestandardowe linie stanu, ktore moga wyrownywac elementy do lewej, srodka, prawej lub rozciagac je na szerokosc terminala. Markdown w terminalu potrafi teraz renderowac wielolinijkowe etykiety na strzalkach diagramow przeplywu Mermaid.</p>
+<p>Źródło: <a href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">OpenAI Codex releases: 0.173.0</a></p>
+<h3>Claude Code v2.1.334</h3>
+<p>Claude Code v2.1.334 dodaje okno wyszukiwania do menu wyboru modelu, gdy lista przekracza 25 pozycji. W systemie Windows dodano opcje pulpitowe dla komputerow z procesorami Arm oraz wprowadzono wiersz konfiguracji automatycznego zwijania okna.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.334">Claude Code releases: v2.1.334</a></p>
+<h3>Przebudowana paleta polecen GitHub</h3>
+<p>GitHub calkowicie przebudowal swoja palete polecen i udostepnil ja ogolnie. Po pieciu latach w fazie podgladu funkcji, nowa paleta zapewnia nawigacje i wyszukiwanie oparte glownie na klawiaturze.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/">GitHub Changelog: The GitHub command palette, rebuilt</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Skribly AI News: Modele Olmicro i Aktualizacje GitHub</title><link>https://newsletter.skribly.pl/pl/wydania/0019-daily-2026-12-01/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0019-daily-2026-12-01/</guid><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><category>Badania</category><category>Agenci</category><category>Narzędzia</category><description>To wydanie omawia nowe otwarte modele hybrydowe od Ai2, aktualizacje Claude Code oraz zmiany narzędziowe w GitHub Copilot.</description><content:encoded><![CDATA[<p>To wydanie omawia nowe otwarte modele hybrydowe od Ai2, aktualizacje Claude Code oraz zmiany narzędziowe w GitHub Copilot.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Skribly AI News: Modele Olmicro i Aktualizacje GitHub</h2>
