@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>AI Agent Updates and EU Regulation</title><link>https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate><category>Research</category><category>Agents</category><category>Policy</category><category>Tools</category><description>This issue covers the release of MolmoWeb 2, new features for Claude Code, and the enforcement of EU AI regulations.</description><content:encoded><![CDATA[<p>This issue covers the release of MolmoWeb 2, new features for Claude Code, and the enforcement of EU AI regulations.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>AI Agent Updates and EU Regulation</h2>
+<h3>Introducing MolmoWeb 2</h3>
+<p>MolmoWeb 2 is a new family of open visual web agents designed for complex browsing tasks. The release includes model weights, training data, and code, all built using reinforcement learning.</p>
+<p>Source: <a href="https://allenai.org/blog/molmoweb2">Ai2 Blog: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</a></p>
+<h2>In brief</h2>
+<h3>Claude Code v2.1.335</h3>
+<p>The latest update adds a command to connect remote MCP servers via the terminal. It also introduces tab completion for several model and configuration arguments.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">Claude Code releases: v2.1.335</a></p>
+<h3>EU ban on AI nudification apps</h3>
+<p>The EU AI Act now applies to systems generating non-consensual sexually explicit content. This includes a ban on applications specifically designed for nudification.</p>
+<p>Source: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission, Shaping Europe&#39;s digital future (AI items): EU ban on AI ‘nudification&#39; apps starts to a…</a></p>
+<h3>OpenCode v2.4.4</h3>
+<p>This release allows plugins to intercept and respond to model HTTP requests directly using custom hooks. It also adds pop-out settings and new theme options.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.4">OpenCode releases: v2.4.4</a></p>
+<h3>Per-model token breakdown in GitHub API</h3>
+<p>GitHub now provides a per-model breakdown of token usage for AI credits through its REST API. These details are available via the existing AI credit usage endpoints.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/">GitHub Changelog: Per-model token breakdown in the AI usage REST API</a></p>
+<h3>GitHub Actions pull_request_target enforcement</h3>
+<p>GitHub has begun blocking pull_request_target workflows by default in public repositories. Exceptions require an explicit event policy to be configured.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/">GitHub Changelog: pull_request_target enforcement begins December 2</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>New Open Weights and Developer Tools</title><link>https://newsletter.skribly.pl/issues/0020-daily-2026-12-02/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0020-daily-2026-12-02/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Research</category><category>Agents</category><category>Tools</category><description>This edition covers the release of large open weights models, updates to coding agents, and new terminal features.</description><content:encoded><![CDATA[<p>This edition covers the release of large open weights models, updates to coding agents, and new terminal features.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>New Open Weights and Developer Tools</h2>

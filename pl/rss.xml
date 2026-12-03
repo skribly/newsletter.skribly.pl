@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Aktualizacje agentów AI i regulacje UE</title><link>https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate><category>Badania</category><category>Agenci</category><category>Prawo i polityka</category><category>Narzędzia</category><description>W tym wydaniu omawiamy premierę MolmoWeb 2, nowe funkcje w Claude Code oraz wejście w życie regulacji AI w Unii Europejskiej.</description><content:encoded><![CDATA[<p>W tym wydaniu omawiamy premierę MolmoWeb 2, nowe funkcje w Claude Code oraz wejście w życie regulacji AI w Unii Europejskiej.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Aktualizacje agentów AI i regulacje UE</h2>
+<h3>Wprowadzenie MolmoWeb 2</h3>
+<p>MolmoWeb 2 to nowa rodzina otwartych wizualnych agentów internetowych przeznaczonych do obsługi złożonych zadań przeglądania. Wydanie zawiera wagi modeli, dane treningowe oraz kod, a całość została stworzona przy użyciu uczenia przez wzmacnianie.</p>
+<p>Źródło: <a href="https://allenai.org/blog/molmoweb2">Ai2 Blog: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</a></p>
+<h2>W skrócie</h2>
+<h3>Claude Code v2.1.335</h3>
+<p>Najnowsza aktualizacja dodaje polecenie umożliwiające łączenie zdalnych serwerów MCP bezpośrednio z terminala. Wprowadzono również uzupełnianie tabulatorem dla kilku argumentów modelu oraz konfiguracji.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">Claude Code releases: v2.1.335</a></p>
+<h3>Unijny zakaz aplikacji typu nudification</h3>
+<p>Unijny akt o sztucznej inteligencji ma teraz zastosowanie do systemów generujących treści o charakterze seksualnym bez zgody użytkownika. Przepisy obejmują zakaz stosowania aplikacji zaprojektowanych do tworzenia treści typu nudification.</p>
+<p>Źródło: <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">European Commission, Shaping Europe&#39;s digital future (AI items): EU ban on AI ‘nudification&#39; apps starts to a…</a></p>
+<h3>OpenCode v2.4.4</h3>
+<p>To wydanie umożliwia wtyczkom bezpośrednie przechwytywanie i odpowiadanie na żądania HTTP modelu za pomocą niestandardowych hooków. Dodano również wyskakujące ustawienia oraz nowe opcje motywów.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.4">OpenCode releases: v2.4.4</a></p>
+<h3>Szczegółowe zużycie tokenów w API GitHub</h3>
+<p>GitHub udostępnia teraz szczegółowe zestawienie zużycia tokenów dla poszczególnych modeli w ramach kredytów AI poprzez API REST. Dane te są dostępne za pośrednictwem istniejących punktów końcowych dotyczących zużycia kredytów AI.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/">GitHub Changelog: Per-model token breakdown in the AI usage REST API</a></p>
+<h3>Wymuszenie zasad pull_request_target w GitHub Actions</h3>
+<p>GitHub rozpoczął domyślne blokowanie przepływów pracy typu pull_request_target w publicznych repozytoriach. Wyjątki wymagają skonfigurowania jawnej polityki zdarzeń.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/">GitHub Changelog: pull_request_target enforcement begins December 2</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Nowe wagi otwarte i narzedzia dla deweloperow</title><link>https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Badania</category><category>Agenci</category><category>Narzędzia</category><description>To wydanie omawia wydanie duzych modeli z otwartymi wagami, aktualizacje agentow kodujacych oraz nowe funkcje terminala.</description><content:encoded><![CDATA[<p>To wydanie omawia wydanie duzych modeli z otwartymi wagami, aktualizacje agentow kodujacych oraz nowe funkcje terminala.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Nowe wagi otwarte i narzedzia dla deweloperow</h2>
