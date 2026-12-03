@@ -12049,7 +12049,7 @@ SOFTWARE.
 
 Skribly icon set (the glyphs drawn for Skribly)
 License: MIT
-Repository: https://github.com/skribly/ui
+Repository: https://ui.skribly.pl/icons/
 
 --- skribly-icons.txt
 The glyphs of the Skribly icon set that are drawn for Skribly and are not part of Lucide or Simple Icons (the sources
