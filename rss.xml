@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Gemini API adds mid-conversation instructions</title><link>https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><category>Models</category><category>Research</category><category>Open source</category><category>Tools</category><category>Agents</category><description>Google has introduced mid-conversation instructions in the Gemini API. Developers can now update system instructions and tools while preserving their prompt cache.</description><content:encoded><![CDATA[<p>Google has introduced mid-conversation instructions in the Gemini API. Developers can now update system instructions and tools while preserving their prompt cache.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Gemini API adds mid-conversation instructions</h2>
+<h3>Mid-conversation instructions in the Gemini API</h3>
+<p>The Gemini API now allows developers to update system instructions and tools mid-conversation. This update can be applied directly while preserving prompt cache.</p>
+<p>Source: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Google AI Blog: Introducing mid-conversation instructions in the Gemini API</a></p>
+<h2>In brief</h2>
+<h3>Molmo 3 brings 3D understanding to vision-language models</h3>
+<p>Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding. The release provides 4B and 8B weights, training data, and code.</p>
+<p>Source: <a href="https://allenai.org/blog/molmo3">Ai2 Blog: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></p>
+<h3>Hugging Face Transformers v5.26.0 adds support for Qwen4</h3>
+<p>Transformers v5.26.0 introduces support for Qwen4, which combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU network. In the library, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles conditional tasks.</p>
+<p>Source: <a href="https://github.com/huggingface/transformers/releases/tag/v5.26.0">Transformers releases: Release v5.26.0</a></p>
+<h3>GitHub Copilot server-to-server authentication is now GA</h3>
+<p>Server-to-server authentication for GitHub Copilot is now generally available following its public preview in October. The capability lets services and agents built with the Copilot SDK use short-lived credentials.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/">GitHub Changelog: GitHub Copilot server-to-server authentication is now generally available</a></p>
+<h3>Dependency vulnerability and license scans in Copilot code review</h3>
+<p>Copilot code review can now flag a risky dependency in the pull request that adds it, enabling developers to address issues before merging. Both dependency vulnerability and license compliance scans are available in public preview and are subject to change.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/">GitHub Changelog: Copilot code review: Dependency vulnerability and license compliance scans</a></p>
+<h3>OpenAI Codex 0.174.0 adds Cloud chat commands</h3>
+<p>Codex 0.174.0 adds commands to start a Cloud chat with codex --cloud or resume one with codex resume --cloud. Developers can use --env to specify an environment for a new chat, and the terminal remembers the chosen environment for each project.</p>
+<p>Source: <a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">OpenAI Codex releases: 0.174.0</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>AI Agent Updates and EU Regulation</title><link>https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate><category>Research</category><category>Agents</category><category>Policy</category><category>Tools</category><description>This issue covers the release of MolmoWeb 2, new features for Claude Code, and the enforcement of EU AI regulations.</description><content:encoded><![CDATA[<p>This issue covers the release of MolmoWeb 2, new features for Claude Code, and the enforcement of EU AI regulations.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>AI Agent Updates and EU Regulation</h2>

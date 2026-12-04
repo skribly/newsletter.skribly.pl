@@ -13,6 +13,7 @@ A short digest every morning, written automatically from the sources, and a week
 
 ## Issues
 
+- [Issue 22: Gemini API adds mid-conversation instructions](https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/): Google has introduced mid-conversation instructions in the Gemini API. Developers can now update system instructions and tools while preserving their prompt cache. Polish: https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/
 - [Issue 21: AI Agent Updates and EU Regulation](https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/): This issue covers the release of MolmoWeb 2, new features for Claude Code, and the enforcement of EU AI regulations. Polish: https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/
 - [Issue 20: New Open Weights and Developer Tools](https://newsletter.skribly.pl/issues/0020-daily-2026-12-02/): This edition covers the release of large open weights models, updates to coding agents, and new terminal features. Polish: https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/
 - [Issue 19: Skribly AI News: Olmicro Models and GitHub Updates](https://newsletter.skribly.pl/issues/0019-daily-2026-12-01/): This edition covers new open hybrid models from Ai2, updates to Claude Code, and tool changes for GitHub Copilot. Polish: https://newsletter.skribly.pl/pl/wydania/0019-daily-2026-12-01/

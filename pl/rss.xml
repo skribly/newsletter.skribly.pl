@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Gemini API dodaje instrukcje w trakcie rozmowy</title><link>https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><category>Modele</category><category>Badania</category><category>Open source</category><category>Narzędzia</category><category>Agenci</category><description>Google wprowadziło do Gemini API instrukcje w trakcie konwersacji. Deweloperzy mogą teraz aktualizować instrukcje systemowe i narzędzia przy zachowaniu pamięci podręcznej promptu.</description><content:encoded><![CDATA[<p>Google wprowadziło do Gemini API instrukcje w trakcie konwersacji. Deweloperzy mogą teraz aktualizować instrukcje systemowe i narzędzia przy zachowaniu pamięci podręcznej promptu.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Gemini API dodaje instrukcje w trakcie rozmowy</h2>
+<h3>Instrukcje w trakcie konwersacji w Gemini API</h3>
+<p>Gemini API pozwala teraz na aktualizowanie instrukcji systemowych oraz narzędzi w trakcie trwania konwersacji. Modyfikacje można wprowadzać przy jednoczesnym zachowaniu pamięci podręcznej promptu.</p>
+<p>Źródło: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Google AI Blog: Introducing mid-conversation instructions in the Gemini API</a></p>
+<h2>W skrócie</h2>
+<h3>Molmo 3 wprowadza rozumienie 3D do modeli wizualno-językowych</h3>
+<p>Molmo 3 to otwarta rodzina modeli wizualno-językowych łącząca percepcję 3D, zakotwiczenie wizualne oraz wnioskowanie przestrzenne i ucieleśnione z ogólnym rozumieniem obrazu i wideo. Projekt udostępnia wagi 4B i 8B, dane treningowe oraz kod.</p>
+<p>Źródło: <a href="https://allenai.org/blog/molmo3">Ai2 Blog: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></p>
+<h3>Transformers v5.26.0 dodaje obsługę modelu Qwen4</h3>
+<p>W bibliotece Transformers v5.26.0 dodano obsługę modelu Qwen4, który łączy architektury Gated DeltaNet oraz Qwen Sparse Attention z połączeniami GatedResidual i gęstą siecią SwiGLU. W ramach biblioteki klasa Qwen4ForCausalLM odpowiada za generowanie tekstu, a Qwen4ForConditionalGeneration za generowanie warunkowe.</p>
+<p>Źródło: <a href="https://github.com/huggingface/transformers/releases/tag/v5.26.0">Transformers releases: Release v5.26.0</a></p>
+<h3>Uwierzytelnianie server-to-server w Copilot ogólnie dostępne</h3>
+<p>Uwierzytelnianie server-to-server w GitHub Copilot osiągnęło ogólną dostępność po testach w trybie public preview rozpoczętych w październiku. Funkcja pozwala usługom i agentom budowanym za pomocą Copilot SDK na korzystanie z krótkoterminowych poświadczeń.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/">GitHub Changelog: GitHub Copilot server-to-server authentication is now generally available</a></p>
+<h3>Skanowanie podatności zależności i licencji w Copilot code review</h3>
+<p>Narzędzie Copilot code review potrafi teraz oznaczyć ryzykowną zależność bezpośrednio w pull requeście, który ją dodaje, co pozwala na jej naprawę przed scaleniem kodu. Skanowanie podatności zależności oraz zgodności licencyjnej jest dostępne w wersji public preview i może ulec zmianie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/">GitHub Changelog: Copilot code review: Dependency vulnerability and license compliance scans</a></p>
+<h3>OpenAI Codex 0.174.0 dodaje polecenia Cloud chat</h3>
+<p>W Codex 0.174.0 dodano możliwość rozpoczęcia czatu Cloud za pomocą polecenia codex --cloud lub jego wznowienia przez codex resume --cloud. Opcja --env pozwala wybrać środowisko dla nowego czatu, a terminal zapamiętuje wybrane środowisko dla danego projektu.</p>
+<p>Źródło: <a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">OpenAI Codex releases: 0.174.0</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Aktualizacje agentów AI i regulacje UE</title><link>https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate><category>Badania</category><category>Agenci</category><category>Prawo i polityka</category><category>Narzędzia</category><description>W tym wydaniu omawiamy premierę MolmoWeb 2, nowe funkcje w Claude Code oraz wejście w życie regulacji AI w Unii Europejskiej.</description><content:encoded><![CDATA[<p>W tym wydaniu omawiamy premierę MolmoWeb 2, nowe funkcje w Claude Code oraz wejście w życie regulacji AI w Unii Europejskiej.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Aktualizacje agentów AI i regulacje UE</h2>
