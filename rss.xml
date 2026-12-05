@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>OpenCode v2.4.5 and Claude Code updates</title><link>https://newsletter.skribly.pl/issues/0023-daily-2026-12-05/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0023-daily-2026-12-05/</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Tools</category><description>OpenCode v2.4.5 improves MCP server resilience during dropped connections and updates its desktop interface. Meanwhile, Claude Code adds in-terminal plugin installations.</description><content:encoded><![CDATA[<p>OpenCode v2.4.5 improves MCP server resilience during dropped connections and updates its desktop interface. Meanwhile, Claude Code adds in-terminal plugin installations.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>OpenCode v2.4.5 and Claude Code updates</h2>
+<h3>OpenCode v2.4.5 improves MCP server handling</h3>
+<p>OpenCode v2.4.5 ensures that MCP server tools stay available when a connection drops, reconnecting on the next call. New sessions can now start with each server saved tool list instead of waiting for a connection to establish. The release also adds a new Question UI in Desktop.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5">OpenCode releases: v2.4.5</a></p>
+<h2>In brief</h2>
+<h3>Claude Code v2.1.337 adds terminal plugin installer</h3>
+<p>Claude Code v2.1.337 introduces the plugin install command in the terminal to fetch plugins from repository paths or addresses. The update brings clickable file paths in Markdown, a progress spinner, and scrolling mod panes. It also adds unbound chords in ui.key.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Claude Code releases: v2.1.337</a></p>
+<h3>Copilot usage metrics API adds pull request activity</h3>
+<p>The Copilot usage metrics API now includes pull request activity for enterprises and organizations. The user-level 1-day and 28-day reports feature a pull requests object detailing this activity for each user row.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">GitHub Changelog: Copilot usage metrics API adds user pull request activity</a></p>
+<h3>GitHub previews repository code coverage view</h3>
+<p>GitHub Code Quality has introduced a Code coverage view for repositories in public preview. The feature measures the percentage of reported source-code lines executed by tests.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/">GitHub Changelog: Repository code coverage view is now in public preview</a></p>
+<h3>Expiring tokens required for new GitHub Apps</h3>
+<p>Starting January 5, 2027, newly registered GitHub Apps and OAuth apps will support only expiring user access tokens. Tokens issued before that date will not be affected.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/">GitHub Changelog: New GitHub Apps and OAuth apps require expiring user tokens</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0023-daily-2026-12-05/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>Gemini API adds mid-conversation instructions</title><link>https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><category>Models</category><category>Research</category><category>Open source</category><category>Tools</category><category>Agents</category><description>Google has introduced mid-conversation instructions in the Gemini API. Developers can now update system instructions and tools while preserving their prompt cache.</description><content:encoded><![CDATA[<p>Google has introduced mid-conversation instructions in the Gemini API. Developers can now update system instructions and tools while preserving their prompt cache.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>Gemini API adds mid-conversation instructions</h2>

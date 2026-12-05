@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>OpenCode v2.4.5 i nowości w Claude Code</title><link>https://newsletter.skribly.pl/pl/wydania/0023-daily-2026-12-05/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0023-daily-2026-12-05/</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Narzędzia</category><description>OpenCode v2.4.5 zwiększa odporność na rozłączenia serwerów MCP i wprowadza zmiany w interfejsie desktopowym. Z kolei Claude Code zyskał instalator wtyczek wprost z terminala.</description><content:encoded><![CDATA[<p>OpenCode v2.4.5 zwiększa odporność na rozłączenia serwerów MCP i wprowadza zmiany w interfejsie desktopowym. Z kolei Claude Code zyskał instalator wtyczek wprost z terminala.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>OpenCode v2.4.5 i nowości w Claude Code</h2>
+<h3>OpenCode v2.4.5 usprawnia obsługę serwerów MCP</h3>
+<p>W wersji OpenCode v2.4.5 narzędzia serwerów MCP pozostają dostępne po zerwaniu połączenia i wznawiają je przy kolejnym wywołaniu. Nowe sesje mogą uruchamiać się z zapisaną listą narzędzi zamiast czekać na nawiązanie połączenia. Wydanie wprowadza także nowy interfejs pytań w aplikacji Desktop.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5">OpenCode releases: v2.4.5</a></p>
+<h2>W skrócie</h2>
+<h3>Claude Code v2.1.337 dodaje instalator wtyczek w terminalu</h3>
+<p>Claude Code v2.1.337 wprowadza polecenie instalacji wtyczek w terminalu przy użyciu ścieżek repozytorium lub adresów. Aktualizacja przynosi klikalne ścieżki plików w Markdownie, wskaźnik postępu oraz przewijanie paneli modów. Dodano także nieprzypisane kombinacje klawiszy w ui.key.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Claude Code releases: v2.1.337</a></p>
+<h3>API metryk Copilota z danymi o pull requestach</h3>
+<p>API metryk użycia Copilota zawiera teraz dane o aktywności w pull requestach dla organizacji i kont enterprise. Raporty użytkowników obejmujące 1 i 28 dni zostały uzupełnione o odpowiedni obiekt z tymi informacjami.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">GitHub Changelog: Copilot usage metrics API adds user pull request activity</a></p>
+<h3>Podgląd pokrycia kodu w repozytoriach na GitHubie</h3>
+<p>W ramach GitHub Code Quality udostępniono publiczny podgląd widoku pokrycia kodu dla repozytoriów. Rozwiązanie to mierzy odsetek zaraportowanych linii kodu źródłowego wykonywanych podczas testów.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/">GitHub Changelog: Repository code coverage view is now in public preview</a></p>
+<h3>Wygasające tokeny dla nowych aplikacji w GitHubie</h3>
+<p>Od 5 stycznia 2027 roku nowo rejestrowane aplikacje GitHub Apps i OAuth będą obsługiwać wyłącznie wygasające tokeny dostępu użytkowników. Tokeny wydane przed tym terminem zachowają dotychczasowe działanie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/">GitHub Changelog: New GitHub Apps and OAuth apps require expiring user tokens</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0023-daily-2026-12-05/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Gemini API dodaje instrukcje w trakcie rozmowy</title><link>https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><category>Modele</category><category>Badania</category><category>Open source</category><category>Narzędzia</category><category>Agenci</category><description>Google wprowadziło do Gemini API instrukcje w trakcie konwersacji. Deweloperzy mogą teraz aktualizować instrukcje systemowe i narzędzia przy zachowaniu pamięci podręcznej promptu.</description><content:encoded><![CDATA[<p>Google wprowadziło do Gemini API instrukcje w trakcie konwersacji. Deweloperzy mogą teraz aktualizować instrukcje systemowe i narzędzia przy zachowaniu pamięci podręcznej promptu.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Gemini API dodaje instrukcje w trakcie rozmowy</h2>

@@ -13,6 +13,7 @@ A short digest every morning, written automatically from the sources, and a week
 
 ## Issues
 
+- [Issue 23: OpenCode v2.4.5 and Claude Code updates](https://newsletter.skribly.pl/issues/0023-daily-2026-12-05/): OpenCode v2.4.5 improves MCP server resilience during dropped connections and updates its desktop interface. Meanwhile, Claude Code adds in-terminal plugin installations. Polish: https://newsletter.skribly.pl/pl/wydania/0023-daily-2026-12-05/
 - [Issue 22: Gemini API adds mid-conversation instructions](https://newsletter.skribly.pl/issues/0022-daily-2026-12-04/): Google has introduced mid-conversation instructions in the Gemini API. Developers can now update system instructions and tools while preserving their prompt cache. Polish: https://newsletter.skribly.pl/pl/wydania/0022-daily-2026-12-04/
 - [Issue 21: AI Agent Updates and EU Regulation](https://newsletter.skribly.pl/issues/0021-daily-2026-12-03/): This issue covers the release of MolmoWeb 2, new features for Claude Code, and the enforcement of EU AI regulations. Polish: https://newsletter.skribly.pl/pl/wydania/0021-daily-2026-12-03/
 - [Issue 20: New Open Weights and Developer Tools](https://newsletter.skribly.pl/issues/0020-daily-2026-12-02/): This edition covers the release of large open weights models, updates to coding agents, and new terminal features. Polish: https://newsletter.skribly.pl/pl/wydania/0020-daily-2026-12-02/
