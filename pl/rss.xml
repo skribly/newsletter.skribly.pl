@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>OpenAI Codex 0.175.0 i nowe wydania narzedzi AI</title><link>https://newsletter.skribly.pl/pl/wydania/0024-daily-2026-12-09/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0024-daily-2026-12-09/</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Badania</category><category>Narzędzia</category><category>Open source</category><description>OpenAI Codex 0.175.0 pozwala uruchamiac zadania Cloud bezposrednio ze skryptow oraz przegladac zmiany w drzewie roboczym. Oto najnowsze wiesci ze swiata modeli i narzedzi programistycznych.</description><content:encoded><![CDATA[<p>OpenAI Codex 0.175.0 pozwala uruchamiac zadania Cloud bezposrednio ze skryptow oraz przegladac zmiany w drzewie roboczym. Oto najnowsze wiesci ze swiata modeli i narzedzi programistycznych.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>OpenAI Codex 0.175.0 i nowe wydania narzedzi AI</h2>
+<h3>OpenAI Codex 0.175.0</h3>
+<p>Wydanie wprowadza mozliwosc uruchamiania zadan Cloud ze skryptow za pomoca polecenia codex exec --cloud, wznawiania watkow Cloud oraz strumieniowania wynikow w formacie JSON. Polecenie /diff pokazuje teraz zmiany zaindeksowane, niezaindeksowane i niesledzone w calym drzewie roboczym, rowniez z poziomu podkatalogu.</p>
+<p>Źródło: <a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">OpenAI Codex releases: 0.175.0</a></p>
+<h2>W skrócie</h2>
+<h3>OpenCode v2.5.0 laczy polaczenia ze zdalnymi serwerami MCP</h3>
+<p>Zdalne serwery MCP dziela teraz jedno polaczenie pomiedzy wszystkimi otwartymi katalogami, zamiast otwierac osobne dla kazdego z nich. Mozna zrezygnowac z tego zachowania, konfigurujac opcje pool: false na serwerze.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.5.0">OpenCode releases: v2.5.0</a></p>
+<h3>SPECTER3: modele embeddingowe dla publikacji naukowych i patentow</h3>
+<p>SPECTER3 to rodzina otwartych modeli embeddingowych przeznaczonych do prac naukowych oraz patentow. Zostala wydana wraz ze SPECTER-Bench, sluzacym do trenowania i ewaluacji systemow wyszukiwania naukowego i patentowego.</p>
+<p>Źródło: <a href="https://allenai.org/blog/specter3">Ai2 Blog: SPECTER3: Embeddings for scientific search and patent retrieval</a></p>
+<h3>Claude Code v2.1.340 dodaje blokade effort level i logowanie Google</h3>
+<p>W narzedziu Claude Code dodano opcje lockedEffortLevel do ustawien zarzadzanych, umozliwiajac administratorom zablokowanie poziomu wysilku w organizacji. Wprowadzono takze logowanie przez konto Google w komendzie /login dla organizacji korzystajacych z Vertex AI zarzadzanych w Anthropic Enterprise Admin Console.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340">Claude Code releases: v2.1.340</a></p>
+<h3>Secret scanning dla logow GitHub Actions jest ogolnie dostepny</h3>
+<p>Alerty secret scanning dla logow przeplywow GitHub Actions sa juz ogolnie dostepne. Wykrywaja one obslugiwane wpisy z poufnymi danymi ujawnionymi w logach, uzupelniajac standardowe maskowanie stosowane przez Actions.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/">GitHub Changelog: Secret scanning for GitHub Actions workflow logs is generally available</a></p>
+<h3>vLLM v0.35.0 dodaje obsluge modelu Kimi K3.1 Pro</h3>
+<p>W wydaniu vLLM v0.35.0 wprowadzono pelna obsluge serwowania modelu Kimi K3.1 Pro na ukladach NVIDIA Blackwell oraz AMD MI355X. Zapewniono dedykowane dekodowanie, DCP, dezagregacje P/D oraz szkice GQA DSpark.</p>
+<p>Źródło: <a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0">vLLM releases: v0.35.0</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0024-daily-2026-12-09/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>OpenCode v2.4.5 i nowości w Claude Code</title><link>https://newsletter.skribly.pl/pl/wydania/0023-daily-2026-12-05/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0023-daily-2026-12-05/</guid><pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Narzędzia</category><description>OpenCode v2.4.5 zwiększa odporność na rozłączenia serwerów MCP i wprowadza zmiany w interfejsie desktopowym. Z kolei Claude Code zyskał instalator wtyczek wprost z terminala.</description><content:encoded><![CDATA[<p>OpenCode v2.4.5 zwiększa odporność na rozłączenia serwerów MCP i wprowadza zmiany w interfejsie desktopowym. Z kolei Claude Code zyskał instalator wtyczek wprost z terminala.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>OpenCode v2.4.5 i nowości w Claude Code</h2>
