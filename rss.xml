@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Gemini 4 in Coding Agents and Copilot Review Filters</title><link>https://newsletter.skribly.pl/issues/0025-daily-2026-12-10/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0025-daily-2026-12-10/</guid><pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate><category>Models</category><category>Tools</category><category>Agents</category><description>Google AI Ultra subscribers can now use Gemini 4 in coding agents such as OpenCode and Amp. Meanwhile, GitHub Copilot code review added severity filters for comments on pull requests.</description><content:encoded><![CDATA[<p>Google AI Ultra subscribers can now use Gemini 4 in coding agents such as OpenCode and Amp. Meanwhile, GitHub Copilot code review added severity filters for comments on pull requests.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Gemini 4 in Coding Agents and Copilot Review Filters</h2>
+<h3>Google AI Ultra plan with Gemini 4 in coding agents</h3>
+<p>The Google AI Ultra plan can now be used with Gemini 4 across several coding agents. Supported agents include Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</p>
+<p>Source: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Google AI Blog: Try your Google AI Ultra plan in eligible coding agents</a></p>
+<h2>In brief</h2>
+<h3>GitHub Copilot code review adds comment severity filters</h3>
+<p>GitHub Copilot code review has introduced a new repository setting for pull requests. It allows users to choose which comment severities are posted during code reviews.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/">GitHub Changelog: Severity filters for GitHub Copilot code review</a></p>
+<h3>opencode-native: A new Rust terminal client for OpenCode</h3>
+<p>The release opencode-native 0.1.0-preview.4 introduces a new terminal client for OpenCode written in Rust. It looks and works like the opencode TUI and runs on the same server, which is included in the download. The preview has been run on Linux x64, with builds also prepared for macOS, Windows, and Linux arm64.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4">OpenCode releases: opencode-native 0.1.0-preview.4</a></p>
+<h3>OpenCode v2.5.1 improves tab strip and picker updates</h3>
+<p>OpenCode released version v2.5.1 with changes to the desktop titlebar tab strip, which no longer does work per tab for every other tab so windows with many open tabs stay responsive. Additionally, the composer model and agent pickers now update when another client makes changes.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.5.1">OpenCode releases: v2.5.1</a></p>
+<h3>Claude Code v2.1.341 adds custom headers helper</h3>
+<p>Claude Code released v2.1.341, adding the customHeadersHelper setting to run a command that adds HTTP headers to model requests for gateways requiring short-lived tokens. The release also fixes sessions starting in auto mode when defaultMode is set to default at the top level of user or managed settings.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341">Claude Code releases: v2.1.341</a></p>
+<h3>Research estimates resource usage of ChatGPT and Codex</h3>
+<p>New research estimates the energy, water, and emissions required to answer ChatGPT and Codex queries. The report details the findings alongside the methodology used and its limitations.</p>
+<p>Source: <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI News: How much water and electricity does AI use?</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0025-daily-2026-12-10/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>OpenAI Codex 0.175.0 and New AI Tool Releases</title><link>https://newsletter.skribly.pl/issues/0024-daily-2026-12-09/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0024-daily-2026-12-09/</guid><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Research</category><category>Tools</category><category>Open source</category><description>OpenAI Codex 0.175.0 lets developers run Cloud tasks directly from scripts and inspect worktree diffs. Here are the latest updates in AI coding tools and open models.</description><content:encoded><![CDATA[<p>OpenAI Codex 0.175.0 lets developers run Cloud tasks directly from scripts and inspect worktree diffs. Here are the latest updates in AI coding tools and open models.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>OpenAI Codex 0.175.0 and New AI Tool Releases</h2>
