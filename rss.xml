@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Copilot tool calling and agent workflow updates</title><link>https://newsletter.skribly.pl/issues/0026-daily-2026-12-11/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0026-daily-2026-12-11/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><category>Tools</category><category>Agents</category><category>Open source</category><description>GitHub Copilot introduces a public preview for programmatic tool calling across its CLI, app, Visual Studio Code, and SDK.</description><content:encoded><![CDATA[<p>GitHub Copilot introduces a public preview for programmatic tool calling across its CLI, app, Visual Studio Code, and SDK.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Copilot tool calling and agent workflow updates</h2>
+<h3>Programmatic tool calling in GitHub Copilot</h3>
+<p>Developers can opt in to programmatic tool calling across several GitHub Copilot environments. The public preview is available in the GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">GitHub Changelog: Programmatic tool calling in GitHub Copilot</a></p>
+<h2>In brief</h2>
+<h3>OpenAI Codex 0.177.0 adds plugin search and task switching</h3>
+<p>The 0.177.0 release adds the ability to search installed ChatGPT plugins using /plugins in Cloud and mention them with autocomplete. Users can also switch between conversations, side chats, and Command Center tasks without losing live output or editor state.</p>
+<p>Source: <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0">OpenAI Codex releases: 0.177.0</a></p>
+<h3>Claude Code v2.1.345 adds workflow resumption</h3>
+<p>Claude Code v2.1.345 allows users to resume workflows that failed or were stopped by pressing p in /workflows. Completed agents will not run again during the resume. The release also adds Shift-click text selection without dragging in fullscreen mode for supported terminals.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345">Claude Code releases: v2.1.345</a></p>
+<h3>GitHub Desktop 4.0 brings Copilot-assisted commits</h3>
+<p>GitHub Desktop 4.0 introduces two major changes to commit workflows. Each account now receives its own commit identity, and GitHub Copilot can group changes into focused commits automatically.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/">GitHub Changelog: GitHub Desktop 4.0: Copilot-assisted and per-account commits</a></p>
+<h3>OpenCode native preview client released in Rust</h3>
+<p>A new terminal client called opencode-native has been released in preview, written in Rust. It mirrors the look and operation of the opencode TUI and relies on the bundled server. The build has been verified on Linux x64, with macOS, Windows, and Linux arm64 binaries built the same way.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5">OpenCode releases: opencode-native 0.1.0-preview.5</a></p>
+<h3>Ollama v0.40.22 updates model runners and caching</h3>
+<p>Ollama release v0.40.22 restricts advertised reasoning effort levels to Qwen4 in renderers. It speeds up Inkling 2 Mini on Metal and persists inactive conversation caches in mlxrunner. It also updates image reference handling for EmbeddingGemma 2.</p>
+<p>Source: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.22">Ollama releases: v0.40.22</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0026-daily-2026-12-11/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>Gemini 4 in Coding Agents and Copilot Review Filters</title><link>https://newsletter.skribly.pl/issues/0025-daily-2026-12-10/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0025-daily-2026-12-10/</guid><pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate><category>Models</category><category>Tools</category><category>Agents</category><description>Google AI Ultra subscribers can now use Gemini 4 in coding agents such as OpenCode and Amp. Meanwhile, GitHub Copilot code review added severity filters for comments on pull requests.</description><content:encoded><![CDATA[<p>Google AI Ultra subscribers can now use Gemini 4 in coding agents such as OpenCode and Amp. Meanwhile, GitHub Copilot code review added severity filters for comments on pull requests.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>Gemini 4 in Coding Agents and Copilot Review Filters</h2>

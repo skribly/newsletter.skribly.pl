@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Wywolywanie narzedzi w Copilot i nowosci w agentach</title><link>https://newsletter.skribly.pl/pl/wydania/0026-daily-2026-12-11/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0026-daily-2026-12-11/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Agenci</category><category>Open source</category><description>GitHub Copilot wprowadza wersje public preview programowego wywolywania narzedzi w CLI, aplikacji, Visual Studio Code oraz SDK.</description><content:encoded><![CDATA[<p>GitHub Copilot wprowadza wersje public preview programowego wywolywania narzedzi w CLI, aplikacji, Visual Studio Code oraz SDK.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Wywolywanie narzedzi w Copilot i nowosci w agentach</h2>
+<h3>Programowe wywolywanie narzedzi w GitHub Copilot</h3>
+<p>Programisci moga wlaczyc programowe wywolywanie narzedzi w kilku srodowiskach GitHub Copilot. Funkcja jest dostepna w wersji public preview w GitHub Copilot CLI, aplikacji GitHub Copilot, Visual Studio Code oraz Copilot SDK.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">GitHub Changelog: Programmatic tool calling in GitHub Copilot</a></p>
+<h2>W skrócie</h2>
+<h3>OpenAI Codex 0.177.0 z wyszukiwarka wtyczek i przelaczaniem zadan</h3>
+<p>Wydanie 0.177.0 dodaje mozliwosc przeszukiwania zainstalowanych wtyczek ChatGPT za pomoca /plugins w Cloud oraz wspominania o nich przy uzyciu autouzupelniania. Uzytkownicy moga takze przelaczac sie miedzy rozmowami, czatami bocznymi i zadaniami Command Center z zachowaniem biezacych wynikow oraz stanu edytora.</p>
+<p>Źródło: <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0">OpenAI Codex releases: 0.177.0</a></p>
+<h3>Claude Code v2.1.345 z wznawianiem przerwanych procesow</h3>
+<p>Wersja Claude Code v2.1.345 pozwala wznawiac nieudane lub zatrzymane procesy poprzez nacisniecie p w /workflows. Ukonczeni wczesniej agenci nie uruchamiaja sie ponownie. Dodano rowniez zaznaczanie tekstu za pomoca Shift-click bez przeciagania w trybie pelnoekranowym w obslugiwanych terminalach.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345">Claude Code releases: v2.1.345</a></p>
+<h3>GitHub Desktop 4.0 wprowadza commity wspierane przez Copilot</h3>
+<p>GitHub Desktop 4.0 przynosi dwie istotne zmiany w procesie tworzenia commitow. Kazde konto otrzymuje wlasna tozsamosc commita, a GitHub Copilot pomaga grupowac wprowadzone zmiany w uporzadkowane commity.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/">GitHub Changelog: GitHub Desktop 4.0: Copilot-assisted and per-account commits</a></p>
+<h3>Podglad klienta natywnego OpenCode napisanego w Rust</h3>
+<p>W wersji preview udostepniono opencode-native, czyli nowy klient terminalowy dla OpenCode napisany w jezyku Rust. Wyglada i dziala on tak samo jak TUI opencode oraz korzysta z dolaczonego w paczce serwera. Wydanie przetestowano na systemie Linux x64, a pliki dla systemow macOS, Windows i Linux arm64 skompilowano w ten sam sposob.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5">OpenCode releases: opencode-native 0.1.0-preview.5</a></p>
+<h3>Ollama v0.40.22 aktualizuje mechanizmy uruchomieniowe i pamiec podreczna</h3>
+<p>Wydanie Ollama v0.40.22 ogranicza zglaszane poziomy wysilku wnioskowania w rendererach wylacznie do modelu Qwen4. Wprowadzono przyspieszenie dzialania Inkling 2 Mini na platformie Metal oraz trwale zapisywanie nieaktywnych pamieci podrecznych konwersacji w mlxrunner. Zaktualizowano takze obsluge odwolan graficznych w EmbeddingGemma 2.</p>
+<p>Źródło: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.22">Ollama releases: v0.40.22</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0026-daily-2026-12-11/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Gemini 4 w agentach kodujących i filtry w Copilot</title><link>https://newsletter.skribly.pl/pl/wydania/0025-daily-2026-12-10/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0025-daily-2026-12-10/</guid><pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate><category>Modele</category><category>Narzędzia</category><category>Agenci</category><description>Subskrybenci Google AI Ultra mogą korzystać z Gemini 4 w agentach kodujących, takich jak OpenCode czy Amp. Z kolei GitHub Copilot code review otrzymał filtry poziomu istotności komentarzy w pull requestach.</description><content:encoded><![CDATA[<p>Subskrybenci Google AI Ultra mogą korzystać z Gemini 4 w agentach kodujących, takich jak OpenCode czy Amp. Z kolei GitHub Copilot code review otrzymał filtry poziomu istotności komentarzy w pull requestach.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Gemini 4 w agentach kodujących i filtry w Copilot</h2>
