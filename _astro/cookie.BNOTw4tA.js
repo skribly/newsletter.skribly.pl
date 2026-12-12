@@ -1,3 +1,24 @@
+[
+	`skribly`,
+	`agent`,
+	`tracker`,
+	`skills`,
+	`docs`,
+	`ui`,
+	`core`,
+	`id`,
+	`hub`,
+	`api`,
+	`status`,
+	`trust`,
+	`tools`,
+	`extension`,
+	`newsletter`,
+	`feedback`,
+	`recommend`,
+	`bot`,
+	`projects`
+].filter((e) => e !== `recommend`);
 var e = {
 	skribly: {
 		colour: `accent`,
@@ -147,8 +168,8 @@ var e = {
 			pl: `Tu mieszkają zasady`
 		},
 		url: {
-			en: `https://skribly.pl/apps/agent-skills/`,
-			pl: `https://skribly.pl/pl/apps/agent-skills/`
+			en: `https://skills.skribly.pl/`,
+			pl: `https://skills.skribly.pl/pl/`
 		},
 		...e.skills
 	},
@@ -186,7 +207,7 @@ var a = (e) => ({
 	en: `https://${e}.${n}/`,
 	pl: `https://${e}.${n}/pl/`
 });
-t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.id, a(`id`), t.api, a(`api`), t.feedback, a(`feedback`), a(`time`);
+t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.id, a(`id`), t.api, a(`api`), t.feedback, a(`feedback`);
 var o = (e, t) => {
 	let { name: n, short: r, tag: i, url: a } = s(e);
 	return {

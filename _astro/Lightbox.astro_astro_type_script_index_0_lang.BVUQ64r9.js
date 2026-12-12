@@ -1,5 +1,5 @@
 import { n as e } from "./motion.DMAhcwwu.js";
-import { n as t } from "./strings.DbYCvn56.js";
+import { n as t } from "./strings.CgUJPitm.js";
 var n = 1.5, r = {
 	scale: 1,
 	x: 0,
