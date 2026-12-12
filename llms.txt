@@ -13,6 +13,7 @@ A short digest every morning, written automatically from the sources, and a week
 
 ## Issues
 
+- [Issue 27: GPT-6.3 Astra debuts in GitHub Copilot](https://newsletter.skribly.pl/issues/0027-daily-2026-12-12/): OpenAI's latest model, GPT-6.3 Astra, is now generally available in GitHub Copilot. It is tailored for agentic coding, terminal tasks, and long-running work. Polish: https://newsletter.skribly.pl/pl/wydania/0027-daily-2026-12-12/
 - [Issue 26: Copilot tool calling and agent workflow updates](https://newsletter.skribly.pl/issues/0026-daily-2026-12-11/): GitHub Copilot introduces a public preview for programmatic tool calling across its CLI, app, Visual Studio Code, and SDK. Polish: https://newsletter.skribly.pl/pl/wydania/0026-daily-2026-12-11/
 - [Issue 25: Gemini 4 in Coding Agents and Copilot Review Filters](https://newsletter.skribly.pl/issues/0025-daily-2026-12-10/): Google AI Ultra subscribers can now use Gemini 4 in coding agents such as OpenCode and Amp. Meanwhile, GitHub Copilot code review added severity filters for comments on pull requests. Polish: https://newsletter.skribly.pl/pl/wydania/0025-daily-2026-12-10/
 - [Issue 24: OpenAI Codex 0.175.0 and New AI Tool Releases](https://newsletter.skribly.pl/issues/0024-daily-2026-12-09/): OpenAI Codex 0.175.0 lets developers run Cloud tasks directly from scripts and inspect worktree diffs. Here are the latest updates in AI coding tools and open models. Polish: https://newsletter.skribly.pl/pl/wydania/0024-daily-2026-12-09/

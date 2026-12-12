@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>GPT-6.3 Astra debiutuje w GitHub Copilot</title><link>https://newsletter.skribly.pl/pl/wydania/0027-daily-2026-12-12/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0027-daily-2026-12-12/</guid><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Modele</category><category>Agenci</category><description>Najnowszy model OpenAI, GPT-6.3 Astra, jest już ogólnodostępny w GitHub Copilot. Został stworzony do programowania agentowego, pracy w terminalu oraz długich zadań.</description><content:encoded><![CDATA[<p>Najnowszy model OpenAI, GPT-6.3 Astra, jest już ogólnodostępny w GitHub Copilot. Został stworzony do programowania agentowego, pracy w terminalu oraz długich zadań.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>GPT-6.3 Astra debiutuje w GitHub Copilot</h2>
+<h3>GPT-6.3 Astra jest już dostępny w GitHub Copilot</h3>
+<p>Najnowszy model Astra firmy OpenAI osiągnął ogólną dostępność w usłudze GitHub Copilot. Zaprojektowano go z myślą o programowaniu agentowym, długotrwałych zadaniach oraz pracy w terminalu.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/">GitHub Changelog: GPT-6.3 Astra in GitHub Copilot</a></p>
+<h2>W skrócie</h2>
+<h3>OpenAI ogłasza model GPT-6.3 Astra</h3>
+<p>OpenAI zaprezentowało GPT-6.3 Astra jako swój nowy flagowy model. Wydanie powstało z myślą o najtrudniejszych zadaniach.</p>
+<p>Źródło: <a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI News: Introducing GPT‑6.3 Astra</a></p>
+<h3>OpenAI Codex 0.177.3 wprowadza GPT-6.3 Astra</h3>
+<p>Model GPT-6.3 Astra stał się domyślnym modelem w dołączonym katalogu oraz trafił do Amazon Bedrock i Google Vertex AI. W wydaniu ukryto także nieobsługiwane opcje Persistent reasoning oraz trybu Fast na tych platformach.</p>
+<p>Źródło: <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">OpenAI Codex releases: 0.177.3</a></p>
+<h3>Claude Code v2.1.346 z piaskownicą dla macOS i nowymi ostrzeżeniami</h3>
+<p>W nowej wersji dodano opcję sandbox.allowNewRepositories dla macOS, która pozwala poleceniom w piaskownicy klonować i tworzyć repozytoria git w projekcie. Wprowadzono też ostrzeżenie przy odinstalowywaniu wtyczek o potencjalnie nieusuniętych opcjach lub sekretach.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.346">Claude Code releases: v2.1.346</a></p>
+<h3>OpenCode udostępnia wersję zapoznawczą klienta opencode-native w Rust</h3>
+<p>Wydanie opencode-native 0.1.0-preview.6 przynosi nowego klienta terminalowego dla OpenCode napisanego w języku Rust. Wygląda i działa on tak jak interfejs TUI opencode oraz korzysta z tego samego dołączonego serwera. Wersję zapoznawczą uruchomiono na systemie Linux x64.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6">OpenCode releases: opencode-native 0.1.0-preview.6</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0027-daily-2026-12-12/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Wywolywanie narzedzi w Copilot i nowosci w agentach</title><link>https://newsletter.skribly.pl/pl/wydania/0026-daily-2026-12-11/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0026-daily-2026-12-11/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Agenci</category><category>Open source</category><description>GitHub Copilot wprowadza wersje public preview programowego wywolywania narzedzi w CLI, aplikacji, Visual Studio Code oraz SDK.</description><content:encoded><![CDATA[<p>GitHub Copilot wprowadza wersje public preview programowego wywolywania narzedzi w CLI, aplikacji, Visual Studio Code oraz SDK.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Wywolywanie narzedzi w Copilot i nowosci w agentach</h2>
