@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Skribly AI News: Claude Code v2.1.347, Skydive and More</title><link>https://newsletter.skribly.pl/issues/0028-daily-2026-12-15/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0028-daily-2026-12-15/</guid><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Models</category><category>Tools</category><category>Research</category><description>Today&#39;s issue covers updates to Claude Code, OpenAI&#39;s new Skydive tool, GitHub package firewall changes, and AI refusal behavior research.</description><content:encoded><![CDATA[<p>Today&#39;s issue covers updates to Claude Code, OpenAI&#39;s new Skydive tool, GitHub package firewall changes, and AI refusal behavior research.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Skribly AI News: Claude Code v2.1.347, Skydive and More</h2>
+<h3>Claude Code v2.1.347 released</h3>
+<p>Claude Code v2.1.347 adds /eval-builder in beta on paid plans to test /code-review on past pull requests. It also introduces a prompt allowing actions blocked by auto mode when Claude stops.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347">Claude Code releases: v2.1.347</a></p>
+<h2>In brief</h2>
+<h3>OpenAI announces Skydive</h3>
+<p>Skydive allows ChatGPT to see and operate a Mac in real time. Users can provide typed or voice instructions to guide it while it works.</p>
+<p>Source: <a href="https://openai.com/index/meet-skydive">OpenAI News: Meet Skydive</a></p>
+<h3>GitHub package firewall supports Python</h3>
+<p>The GitHub package firewall now checks Python packages pulled from PyPI against enterprise policies. This extends previous protection that only covered npm packages.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/">GitHub Changelog: Package firewall now supports Python packages</a></p>
+<h3>npm to end direct publishing with bypass-2FA tokens</h3>
+<p>npm targets February 28, 2027, to end direct publishing with granular access tokens that bypass two-factor authentication. When this takes effect, npm will automatically expire them.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/">GitHub Changelog: npm to end direct publishing with bypass-2FA tokens</a></p>
+<h3>Research on AI refusal behavior and defenses</h3>
+<p>Microsoft researchers found that small model edits can remove AI refusal behavior for harmful requests. However, a training-based defense called Fool&#39;s Gold remained effective against this technique.</p>
+<p>Source: <a href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/">Microsoft Research Blog: Small model edits can remove AI refusal behavior, but a training-based defense persi…</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0028-daily-2026-12-15/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>GPT-6.3 Astra debuts in GitHub Copilot</title><link>https://newsletter.skribly.pl/issues/0027-daily-2026-12-12/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0027-daily-2026-12-12/</guid><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate><category>Tools</category><category>Models</category><category>Agents</category><description>OpenAI&#39;s latest model, GPT-6.3 Astra, is now generally available in GitHub Copilot. It is tailored for agentic coding, terminal tasks, and long-running work.</description><content:encoded><![CDATA[<p>OpenAI&#39;s latest model, GPT-6.3 Astra, is now generally available in GitHub Copilot. It is tailored for agentic coding, terminal tasks, and long-running work.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>GPT-6.3 Astra debuts in GitHub Copilot</h2>
