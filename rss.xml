@@ -5,9 +5,35 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Kimi K3.1 Pro arrives in GitHub Copilot</title><link>https://newsletter.skribly.pl/issues/0029-daily-2026-12-16/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0029-daily-2026-12-16/</guid><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><category>Tools</category><category>Agents</category><category>Models</category><description>Moonshot AI&#39;s open-weight model Kimi K3.1 Pro is now generally available in GitHub Copilot for multi-step coding tasks.</description><content:encoded><![CDATA[<p>Moonshot AI&#39;s open-weight model Kimi K3.1 Pro is now generally available in GitHub Copilot for multi-step coding tasks.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Kimi K3.1 Pro arrives in GitHub Copilot</h2>
+<h3>Kimi K3.1 Pro is now generally available in GitHub Copilot</h3>
+<p>Kimi K3.1 Pro is Moonshot AI&#39;s open-weight model designed for multi-step coding tasks. It is now generally available to developers using GitHub Copilot.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/">GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot</a></p>
+<h2>In brief</h2>
+<h3>GitHub Copilot adds cloud computer use</h3>
+<p>GitHub Copilot now supports computer use directly within cloud sessions. Developers can ask the assistant to run, test, and debug applications in the cloud without configuring them locally on their machines.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/">GitHub Changelog: GitHub Copilot now supports computer use in cloud sessions</a></p>
+<h3>Agent Merge in the cloud gains review fixes and smoother rollout</h3>
+<p>Agent Merge operates in the cloud and monitors pull requests to automatically resolve blockers delaying merges. The feature helps pull requests merge faster and has added review fixes alongside an easier rollout process.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/">GitHub Changelog: Agent Merge in the cloud adds review fixes and easier rollout</a></p>
+<h3>Pull request artifacts enter public preview on GitHub</h3>
+<p>GitHub has introduced an Artifacts tab for pull requests in public preview. This space allows people, applications, and agents to attach interactive evidence such as analysis and demos directly to a code change.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/">GitHub Changelog: Pull request artifacts are now in public preview</a></p>
+<h3>OpenAI Codex 0.178.0 defaults to GPT-6.3 Astra</h3>
+<p>OpenAI Codex 0.178.0 sets GPT-6.3 Astra as the default model for new chats in eligible consumer and business accounts without an existing configuration. Users can switch models using the &quot;Try in this thread&quot; option without altering their saved defaults, and run the /goal command in supported chats.</p>
+<p>Source: <a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">OpenAI Codex releases: 0.178.0</a></p>
+<h3>Claude Code v2.1.348 updates hooks and fullscreen navigation</h3>
+<p>Claude Code v2.1.348 introduces attachments to the input of UserPromptSubmit hooks, passing images, documents, and file paths for each image. The release also adds fullscreen navigation shortcuts, allowing users to select text with Shift+Left at an empty prompt and open links.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348">Claude Code releases: v2.1.348</a></p>
+<h3>OpenAI investigates NGINX vulnerability with GPT-6 Cyber</h3>
+<p>OpenAI evaluated an NGINX HTTP/2 vulnerability using GPT-6 Cyber combined with dynamic weird machine programming. Their findings suggest that certain flaws might be exploitable more reliably than previously assumed.</p>
+<p>Source: <a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI News: Dynamic Weird Machine Programming</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0029-daily-2026-12-16/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>Skribly AI News: Claude Code v2.1.347, Skydive and More</title><link>https://newsletter.skribly.pl/issues/0028-daily-2026-12-15/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0028-daily-2026-12-15/</guid><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Models</category><category>Tools</category><category>Research</category><description>Today&#39;s issue covers updates to Claude Code, OpenAI&#39;s new Skydive tool, GitHub package firewall changes, and AI refusal behavior research.</description><content:encoded><![CDATA[<p>Today&#39;s issue covers updates to Claude Code, OpenAI&#39;s new Skydive tool, GitHub package firewall changes, and AI refusal behavior research.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>Skribly AI News: Claude Code v2.1.347, Skydive and More</h2>

@@ -5,9 +5,35 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Kimi K3.1 Pro trafia do GitHub Copilota</title><link>https://newsletter.skribly.pl/pl/wydania/0029-daily-2026-12-16/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0029-daily-2026-12-16/</guid><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Agenci</category><category>Modele</category><description>Model o otwartych wagach Kimi K3.1 Pro od Moonshot AI trafia do ogólnej dostępności w GitHub Copilot do wieloetapowych zadań programistycznych.</description><content:encoded><![CDATA[<p>Model o otwartych wagach Kimi K3.1 Pro od Moonshot AI trafia do ogólnej dostępności w GitHub Copilot do wieloetapowych zadań programistycznych.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Kimi K3.1 Pro trafia do GitHub Copilota</h2>
+<h3>Kimi K3.1 Pro jest już dostępny w GitHub Copilot</h3>
+<p>Kimi K3.1 Pro to model o otwartych wagach od Moonshot AI, przeznaczony do wieloetapowych zadań programistycznych. Trafił on do ogólnej dostępności dla użytkowników GitHub Copilota.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/">GitHub Changelog: Kimi K3.1 Pro is now available in GitHub Copilot</a></p>
+<h2>W skrócie</h2>
+<h3>GitHub Copilot wprowadza obsługę komputera w chmurze</h3>
+<p>GitHub Copilot obsługuje teraz korzystanie z komputera bezpośrednio podczas sesji w chmurze. Programiści mogą zlecić asystentowi uruchamianie, testowanie oraz debugowanie aplikacji w chmurze bez konieczności konfigurowania ich na własnej maszynie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/">GitHub Changelog: GitHub Copilot now supports computer use in cloud sessions</a></p>
+<h3>Agent Merge w chmurze zyskuje poprawki recenzji i łatwiejsze wdrażanie</h3>
+<p>Działający w chmurze Agent Merge obserwuje pull requesty i automatycznie usuwa blokady stojące na drodze do połączenia kodu. Narzędzie przyspiesza scalanie zmian oraz zyskało obsługę poprawek z recenzji i łatwiejsze wdrażanie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/">GitHub Changelog: Agent Merge in the cloud adds review fixes and easier rollout</a></p>
+<h3>Artefakty pull requestów w publicznym preview na GitHubie</h3>
+<p>GitHub udostępnił zakładkę Artifacts w pull requestach w ramach publicznej wersji zapoznawczej. Daje ona użytkownikom, aplikacjom oraz agentom dedykowane miejsce na dołączanie interaktywnych materiałów, takich jak analizy czy dema zmian w kodzie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/">GitHub Changelog: Pull request artifacts are now in public preview</a></p>
+<h3>OpenAI Codex 0.178.0 wprowadza domyślny model GPT-6.3 Astra</h3>
+<p>W wersji OpenAI Codex 0.178.0 model GPT-6.3 Astra staje się domyślny dla nowych rozmów na uprawnionych kontach indywidualnych i firmowych bez własnej konfiguracji. Opcja &quot;Try in this thread&quot; pozwala przetestować model w danym wątku bez modyfikowania zapisanych preferencji, a w obsługiwanych czatach można wywołać polecenie /goal.</p>
+<p>Źródło: <a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">OpenAI Codex releases: 0.178.0</a></p>
+<h3>Claude Code v2.1.348 aktualizuje hooki i nawigację pełnoekranową</h3>
+<p>Claude Code v2.1.348 dodaje załączniki do danych wejściowych w hookach UserPromptSubmit, przekazując obrazy i dokumenty wraz ze ścieżkami do plików graficznych. Wydanie wprowadza również skróty klawiszowe w trybie pełnoekranowym, pozwalające zaznaczać tekst za pomocą Shift+Left w pustym wierszu poleceń oraz otwierać linki.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348">Claude Code releases: v2.1.348</a></p>
+<h3>OpenAI bada podatność NGINX za pomocą GPT-6 Cyber</h3>
+<p>OpenAI zbadało podatność NGINX HTTP/2, wykorzystując model GPT-6 Cyber oraz technikę dynamic weird machine programming. Z ustaleń wynika, że niektóre luki mogą nadawać się do stabilnego wykorzystania w większym stopniu, niż dotychczas przypuszczano.</p>
+<p>Źródło: <a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI News: Dynamic Weird Machine Programming</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0029-daily-2026-12-16/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Skribly AI News: Claude Code v2.1.347, Skydive i inne</title><link>https://newsletter.skribly.pl/pl/wydania/0028-daily-2026-12-15/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0028-daily-2026-12-15/</guid><pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Modele</category><category>Narzędzia</category><category>Badania</category><description>Dzisiejszy numer omawia aktualizacji Claude Code, nowe narzędzie Skydive od OpenAI, zmiany w zaporze pakietów GitHub oraz badania nad odmowami AI.</description><content:encoded><![CDATA[<p>Dzisiejszy numer omawia aktualizacji Claude Code, nowe narzędzie Skydive od OpenAI, zmiany w zaporze pakietów GitHub oraz badania nad odmowami AI.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Skribly AI News: Claude Code v2.1.347, Skydive i inne</h2>
