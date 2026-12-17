@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>GitHub Copilot jest ogólnie dostępny w Xcode</title><link>https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/</guid><pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Open source</category><category>Agenci</category><description>GitHub Copilot jest już ogólnie dostępny bezpośrednio w Xcode 27.3. Programiści mogą korzystać z możliwości agentowych bez instalowania wersji beta.</description><content:encoded><![CDATA[<p>GitHub Copilot jest już ogólnie dostępny bezpośrednio w Xcode 27.3. Programiści mogą korzystać z możliwości agentowych bez instalowania wersji beta.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>GitHub Copilot jest ogólnie dostępny w Xcode</h2>
+<h3>GitHub Copilot jest ogólnie dostępny w Xcode</h3>
+<p>Wraz z wydaniem Xcode 27.3 GitHub Copilot stał się ogólnie dostępny bezpośrednio we wbudowanym asystencie kodowania. Integracja ta udostępnia agentowe funkcje programowania bez konieczności instalowania wersji beta.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/">GitHub Changelog: GitHub Copilot is now generally available in Xcode</a></p>
+<h2>W skrócie</h2>
+<h3>Ollama dodaje lokalną obsługę Nemotron 3.5 Decision 8B</h3>
+<p>Model nemotron-3.5-decision od NVIDIA jest teraz obsługiwany lokalnie w Ollama i wymaga pobrania 7.2 GB danych. Jest to pierwszy otwarty model decyzyjny od NVIDIA. Przyjmuje tekst oraz zwraca opcje wyboru, prawdopodobieństwa tak/nie i oceny dla zadanych pytań.</p>
+<p>Źródło: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.23">Ollama releases: v0.40.23</a></p>
+<h3>Claude Code v2.1.349 dodaje subskrypcje zdarzeń MCP</h3>
+<p>Wersja Claude Code v2.1.349 wprowadza subskrybowanie zdarzeń z serwerów MCP w ramach opcjonalnej bety dla planów Pro, Max i Ultra. Dodano także Claude Platform, czyli wbudowaną wtyczkę przeszukującą Claude API.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349">Claude Code releases: v2.1.349</a></p>
+<h3>REST API GitHub pozwala przypisać alerty do agentic autofix</h3>
+<p>GitHub REST API pozwala teraz na przypisanie do 25 alertów skanowania kodu z tego samego repozytorium do pojedynczej sesji agentic autofix. Umożliwia to zautomatyzowanie procesu naprawy kodu bez ręcznych działań w interfejsie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/">GitHub Changelog: Assign code scanning alerts to agentic autofix via REST API</a></p>
+<h3>Interaktywne aplikacje MCP w aplikacji GitHub Copilot</h3>
+<p>Interaktywne aplikacje Model Context Protocol (MCP) pojawiły się w aplikacji GitHub Copilot w ramach publicznego podglądu. Umożliwia to korzystanie z aplikacji MCP bezpośrednio w Copilocie.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/">GitHub Changelog: MCP Apps in the GitHub Copilot app</a></p>
+<h3>Cotygodniowe skanowanie AI w repozytoriach na GitHubie</h3>
+<p>GitHub pozwala teraz zaplanować cotygodniowe uruchamianie AI Scan na domyślnej gałęzi repozytorium. Dzięki temu skanowanie odbywa się automatycznie bez ręcznego uruchamiania, a funkcję można włączyć w ustawieniach repozytorium.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/">GitHub Changelog: Weekly scheduled AI scans for repositories</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Kimi K3.1 Pro trafia do GitHub Copilota</title><link>https://newsletter.skribly.pl/pl/wydania/0029-daily-2026-12-16/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0029-daily-2026-12-16/</guid><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Agenci</category><category>Modele</category><description>Model o otwartych wagach Kimi K3.1 Pro od Moonshot AI trafia do ogólnej dostępności w GitHub Copilot do wieloetapowych zadań programistycznych.</description><content:encoded><![CDATA[<p>Model o otwartych wagach Kimi K3.1 Pro od Moonshot AI trafia do ogólnej dostępności w GitHub Copilot do wieloetapowych zadań programistycznych.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Kimi K3.1 Pro trafia do GitHub Copilota</h2>

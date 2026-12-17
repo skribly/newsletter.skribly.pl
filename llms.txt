@@ -13,6 +13,7 @@ A short digest every morning, written automatically from the sources, and a week
 
 ## Issues
 
+- [Issue 30: GitHub Copilot is now GA in Xcode](https://newsletter.skribly.pl/issues/0030-daily-2026-12-17/): GitHub Copilot is now generally available directly inside Xcode 27.3. Developers can use its agentic coding capabilities without installing a beta version. Polish: https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/
 - [Issue 29: Kimi K3.1 Pro arrives in GitHub Copilot](https://newsletter.skribly.pl/issues/0029-daily-2026-12-16/): Moonshot AI's open-weight model Kimi K3.1 Pro is now generally available in GitHub Copilot for multi-step coding tasks. Polish: https://newsletter.skribly.pl/pl/wydania/0029-daily-2026-12-16/
 - [Issue 28: Skribly AI News: Claude Code v2.1.347, Skydive and More](https://newsletter.skribly.pl/issues/0028-daily-2026-12-15/): Today's issue covers updates to Claude Code, OpenAI's new Skydive tool, GitHub package firewall changes, and AI refusal behavior research. Polish: https://newsletter.skribly.pl/pl/wydania/0028-daily-2026-12-15/
 - [Issue 27: GPT-6.3 Astra debuts in GitHub Copilot](https://newsletter.skribly.pl/issues/0027-daily-2026-12-12/): OpenAI's latest model, GPT-6.3 Astra, is now generally available in GitHub Copilot. It is tailored for agentic coding, terminal tasks, and long-running work. Polish: https://newsletter.skribly.pl/pl/wydania/0027-daily-2026-12-12/
