@@ -5,9 +5,35 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>MolmoWeb2 in Ollama and New MCP Updates</title><link>https://newsletter.skribly.pl/issues/0031-daily-2026-12-18/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0031-daily-2026-12-18/</guid><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Tools</category><category>Agents</category><category>Models</category><category>Research</category><description>Ai2&#39;s MolmoWeb2 browser agent family is now supported locally in Ollama. Developers can run open models ranging from 2B to 27B parameters to automate web actions directly from screenshots.</description><content:encoded><![CDATA[<p>Ai2&#39;s MolmoWeb2 browser agent family is now supported locally in Ollama. Developers can run open models ranging from 2B to 27B parameters to automate web actions directly from screenshots.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>MolmoWeb2 in Ollama and New MCP Updates</h2>
+<h3>Ollama adds local support for MolmoWeb2 browser agents</h3>
+<p>Ollama v0.40.24 introduces local execution for Ai2&#39;s molmoweb2 family of open browser agents. The models come in 2B, 4B, 9B, and 27B parameter sizes and complete tasks on websites by analyzing screenshots. MolmoWeb2 operates as a browser agent through Ai2&#39;s Chrome extension.</p>
+<p>Source: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2">Ollama releases: v0.40.24</a></p>
+<h2>In brief</h2>
+<h3>Sync GitHub Copilot cloud settings with dotfiles</h3>
+<p>GitHub Copilot users can now bring personal skills, custom agents, and instructions into cloud environments by pushing them to a dotfiles repository. These configurations automatically follow developers across cloud sessions. This allows custom agent setups to remain consistent without manual reconfiguration.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/">GitHub Changelog: Customize GitHub Copilot in the cloud with dotfiles</a></p>
+<h3>Official Swift SDK for MCP reaches Tier 1 status</h3>
+<p>The official Swift SDK for the Model Context Protocol has been elevated to Tier 1 in the MCP tiering system. It now joins TypeScript, Python, C#, Go, Rust, and Ruby among fully supported SDKs. The Swift library offers complete capabilities for developers building either MCP servers or clients.</p>
+<p>Source: <a href="https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/">Model Context Protocol Blog: The Official Swift SDK for MCP Reaches Tier 1</a></p>
+<h3>Claude Code v2.1.352 adds stacked code reviews</h3>
+<p>Claude Code v2.1.352 adds the /code-review --stack command to review a branch and its parent branches in a single pass, grouping findings by branch. Using the --comment flag directs each finding to its appropriate pull request. The release also brings support for deny and ask rules targeting specific tool parameters in settings files.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352">Claude Code releases: v2.1.352</a></p>
+<h3>GitHub MCP server adds Code Quality findings tool</h3>
+<p>The GitHub MCP server now includes a new tool called list_code_quality_findings. The tool allows AI agents to search and triage GitHub Code Quality results directly within a repository. Developers no longer need to manually look up specific finding numbers to direct their agents.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">GitHub Changelog: List GitHub Code Quality findings with the GitHub MCP server</a></p>
+<h3>Google announces EmbeddingGemma for Biomedicine</h3>
+<p>Google introduced EmbeddingGemma for biomedicine, a model created for biomedical applications. The model supports private multimodal search as well as classification tasks. It operates across text, images, and single-cell biological data.</p>
+<p>Source: <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google AI Blog: Introducing EmbeddingGemma for Biomedicine</a></p>
+<h3>Molmo 3 pointing and segmentation ported to vLLM</h3>
+<p>Ai2 research lead Christopher Clark documented the porting of Molmo 3&#39;s segmentation and text-free pointing heads to vLLM. The post details the process and explores how inference infrastructure influences machine learning model design.</p>
+<p>Source: <a href="https://allenai.org/blog/molmo3-vllm">Ai2 Blog: Adding segmentation and text-free pointing to vLLM for Molmo 3</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0031-daily-2026-12-18/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>GitHub Copilot is now GA in Xcode</title><link>https://newsletter.skribly.pl/issues/0030-daily-2026-12-17/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0030-daily-2026-12-17/</guid><pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate><category>Tools</category><category>Open source</category><category>Agents</category><description>GitHub Copilot is now generally available directly inside Xcode 27.3. Developers can use its agentic coding capabilities without installing a beta version.</description><content:encoded><![CDATA[<p>GitHub Copilot is now generally available directly inside Xcode 27.3. Developers can use its agentic coding capabilities without installing a beta version.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>GitHub Copilot is now GA in Xcode</h2>

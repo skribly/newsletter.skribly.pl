@@ -5,9 +5,35 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>MolmoWeb2 w Ollama i nowości w ekosystemie MCP</title><link>https://newsletter.skribly.pl/pl/wydania/0031-daily-2026-12-18/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0031-daily-2026-12-18/</guid><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Narzędzia</category><category>Agenci</category><category>Modele</category><category>Badania</category><description>Ollama wprowadziła lokalną obsługę modeli agentowych MolmoWeb2 od Ai2. Deweloperzy mogą uruchamiać otwarte modele o wielkościach od 2B do 27B parametrów, które wykonują zadania w przeglądarce na podstawie zrzutów ekranu.</description><content:encoded><![CDATA[<p>Ollama wprowadziła lokalną obsługę modeli agentowych MolmoWeb2 od Ai2. Deweloperzy mogą uruchamiać otwarte modele o wielkościach od 2B do 27B parametrów, które wykonują zadania w przeglądarce na podstawie zrzutów ekranu.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>MolmoWeb2 w Ollama i nowości w ekosystemie MCP</h2>
+<h3>Ollama dodaje lokalną obsługę agentów przeglądarkowych MolmoWeb2</h3>
+<p>Wydanie Ollama v0.40.24 wprowadza lokalne wsparcie dla modeli molmoweb2 od Ai2, tworzących rodzinę otwartych agentów przeglądarkowych. Dostępne warianty obejmują rozmiary 2B, 4B, 9B oraz 27B i realizują polecenia na stronach internetowych na bazie zrzutów ekranu. Rozwiązanie MolmoWeb2 działa w przeglądarce za pośrednictwem dedykowanego rozszerzenia Chrome od Ai2.</p>
+<p>Źródło: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2">Ollama releases: v0.40.24</a></p>
+<h2>W skrócie</h2>
+<h3>Synchronizacja ustawień GitHub Copilot w chmurze przez dotfiles</h3>
+<p>GitHub Copilot umożliwia przenoszenie własnych umiejętności, agentów oraz instrukcji do chmury za pośrednictwem repozytorium dotfiles. Spersonalizowane konfiguracje automatycznie podążają za programistą pomiędzy sesjami w chmurze. Ułatwia to zachowanie spójnego środowiska pracy bez konieczności ponownego konfigurowania narzędzi.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/">GitHub Changelog: Customize GitHub Copilot in the cloud with dotfiles</a></p>
+<h3>Oficjalny pakiet Swift SDK dla MCP osiąga status Tier 1</h3>
+<p>Oficjalna biblioteka Swift SDK dla protokołu MCP uzyskała status Tier 1 w oficjalnej klasyfikacji SDK. Dołączyła tym samym do grona w pełni wspieranych technologii, takich jak TypeScript, Python, C#, Go, Rust oraz Ruby. Pakiet zapewnia pełną obsługę protokołu dla twórców serwerów i klientów MCP piszących w języku Swift.</p>
+<p>Źródło: <a href="https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/">Model Context Protocol Blog: The Official Swift SDK for MCP Reaches Tier 1</a></p>
+<h3>Claude Code v2.1.352 wprowadza przeglądy gałęzi w stosie</h3>
+<p>Wydanie Claude Code v2.1.352 dodaje polecenie /code-review --stack, umożliwiające jednoczesny przegląd gałęzi oraz gałęzi ze stosu z grupowaniem uwag według gałęzi. Dodatkowa flaga --comment publikuje komentarze bezpośrednio w odpowiednich pull requestach. W plikach konfiguracyjnych dodano także obsługę reguł deny oraz ask dla poszczególnych parametrów narzędzi.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352">Claude Code releases: v2.1.352</a></p>
+<h3>Serwer GitHub MCP zyskuje narzędzie do inspekcji Code Quality</h3>
+<p>Do serwera GitHub MCP dodano nowe narzędzie o nazwie list_code_quality_findings. Pozwala ono agentom AI na wyszukiwanie i selekcjonowanie wyników GitHub Code Quality bezpośrednio w repozytorium kodu. Dzięki temu programiści nie muszą ręcznie sprawdzać numerów wykrytych problemów przed przekazaniem ich agentom.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">GitHub Changelog: List GitHub Code Quality findings with the GitHub MCP server</a></p>
+<h3>Google prezentuje model EmbeddingGemma dla biomedycyny</h3>
+<p>Google zaprezentowało model EmbeddingGemma dedykowany zastosowaniom biomedycznym. Rozwiązanie to wspiera budowę prywatnych systemów wyszukiwania multimodalnego i zadań klasyfikacji. Obsługuje ono dane tekstowe, obrazy oraz informacje o pojedynczych komórkach.</p>
+<p>Źródło: <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google AI Blog: Introducing EmbeddingGemma for Biomedicine</a></p>
+<h3>Wskazywanie i segmentacja z Molmo 3 przeniesione do vLLM</h3>
+<p>Lider badań w Ai2 Christopher Clark opisał przeniesienie modułów segmentacji oraz beztekstowego wskazywania z modelu Molmo 3 do silnika wnioskowania vLLM. Publikacja omawia to wdrożenie oraz analizuje, w jaki sposób infrastruktura obliczeniowa kształtuje architekturę modeli.</p>
+<p>Źródło: <a href="https://allenai.org/blog/molmo3-vllm">Ai2 Blog: Adding segmentation and text-free pointing to vLLM for Molmo 3</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0031-daily-2026-12-18/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>GitHub Copilot jest ogólnie dostępny w Xcode</title><link>https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/</guid><pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate><category>Narzędzia</category><category>Open source</category><category>Agenci</category><description>GitHub Copilot jest już ogólnie dostępny bezpośrednio w Xcode 27.3. Programiści mogą korzystać z możliwości agentowych bez instalowania wersji beta.</description><content:encoded><![CDATA[<p>GitHub Copilot jest już ogólnie dostępny bezpośrednio w Xcode 27.3. Programiści mogą korzystać z możliwości agentowych bez instalowania wersji beta.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>GitHub Copilot jest ogólnie dostępny w Xcode</h2>
