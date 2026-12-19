@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>Skribly AI News: Claude Code, Gemini Helium &amp; Ollama</title><link>https://newsletter.skribly.pl/issues/0032-daily-2026-12-19/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0032-daily-2026-12-19/</guid><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Tools</category><category>Open source</category><category>Models</category><description>Recent updates bring new features to Claude Code, Gemini Helium to GitHub Copilot, and local support for browser agents in Ollama.</description><content:encoded><![CDATA[<p>Recent updates bring new features to Claude Code, Gemini Helium to GitHub Copilot, and local support for browser agents in Ollama.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>Skribly AI News: Claude Code, Gemini Helium &amp; Ollama</h2>
+<h3>Claude Code v2.1.353</h3>
+<p>Skills from MCP servers are now generally available in Claude Code. The update adds earlier_results to claude -p --output-format json and a shortcut ctrl+x d to deny a blocked site or command.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">Claude Code releases: v2.1.353</a></p>
+<h2>In brief</h2>
+<h3>Gemini Helium in GitHub Copilot</h3>
+<p>Google&#39;s Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/">GitHub Changelog: Gemini Helium in GitHub Copilot</a></p>
+<h3>AI Scan adds cryptography alerts</h3>
+<p>You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography. This helps prepare for a move to post-quantum cryptography.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/">GitHub Changelog: AI Scan adds alerts for weak and classical cryptography</a></p>
+<h3>Ollama adds support for MolmoWeb2</h3>
+<p>Ai2&#39;s molmoweb2 is now supported locally in Ollama in 2B, 4B, 9B and 27B sizes. It is a family of open browser agents that complete tasks on websites by reading screenshots.</p>
+<p>Source: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.24">Ollama releases: v0.40.24</a></p>
+<h3>Introducing GPT-Live-1.2</h3>
+<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>
+<p>Source: <a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI News: Introducing GPT-Live-1.2 with full-duplex video</a></p>
+<h3>OpenCode v2.6.4 release</h3>
+<p>The Sessions sidebar is back and consolidated in OpenCode. You can stick with top tabs or flip to the sidebar for a clean list of open tabs and recent sessions.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.4">OpenCode releases: v2.6.4</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0032-daily-2026-12-19/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>MolmoWeb2 in Ollama and New MCP Updates</title><link>https://newsletter.skribly.pl/issues/0031-daily-2026-12-18/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0031-daily-2026-12-18/</guid><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate><category>Open source</category><category>Tools</category><category>Agents</category><category>Models</category><category>Research</category><description>Ai2&#39;s MolmoWeb2 browser agent family is now supported locally in Ollama. Developers can run open models ranging from 2B to 27B parameters to automate web actions directly from screenshots.</description><content:encoded><![CDATA[<p>Ai2&#39;s MolmoWeb2 browser agent family is now supported locally in Ollama. Developers can run open models ranging from 2B to 27B parameters to automate web actions directly from screenshots.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>MolmoWeb2 in Ollama and New MCP Updates</h2>
