@@ -207,7 +207,7 @@ var a = (e) => ({
 	en: `https://${e}.${n}/`,
 	pl: `https://${e}.${n}/pl/`
 });
-t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.id, a(`id`), t.api, a(`api`), t.feedback, a(`feedback`);
+t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.feedback, a(`feedback`);
 var o = (e, t) => {
 	let { name: n, short: r, tag: i, url: a } = s(e);
 	return {
@@ -227,12 +227,12 @@ o(`skribly`, {}), o(`agent`, {
 	status: `released`,
 	version: `0.4.0`
 }), `${r}`, `${r}`, o(`tracker`, {
-	status: `dev`,
+	status: `live`,
 	tag: {
 		en: `Issues for people and agents, rebuilt on Node.js`,
 		pl: `Zgłoszenia dla ludzi i agentów, przebudowane na Node.js`
 	}
-}), t.hub, a(`hub`), o(`docs`, { status: `live` }), t.core, o(`ui`, { status: `live` });
+}), t.hub, a(`hub`), t.id, a(`id`), t.api, a(`api`), o(`docs`, { status: `live` }), t.core, o(`ui`, { status: `live` });
 function s(e) {
 	let t = i.find((t) => t.id === e);
 	if (!t) throw Error(`Unknown Skribly product: ${e}`);

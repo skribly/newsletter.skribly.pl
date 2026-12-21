@@ -129,25 +129,49 @@ function f(e, t, n, { doc: r = e.ownerDocument } = {}) {
 		e.href = t.sentHref, w.append(` `, e);
 	}
 	o.append(f, h, ...S ? [] : [u(r, t, n)], w, g, _), e.append(a, o);
-	let T = null, E = null, D = (e, t, i = []) => {
-		let a = l(r, `div`, `sk-assistant__message`);
-		if (a.append(l(r, `strong`, `sk-assistant__who`, e), l(r, `p`, `sk-assistant__text`, t)), i.length) {
+	let T = null, E = null, D = (e, i, a = [], o) => {
+		let s = l(r, `div`, `sk-assistant__message`);
+		if (s.append(l(r, `strong`, `sk-assistant__who`, e), l(r, `p`, `sk-assistant__text`, i)), a.length) {
 			let e = l(r, `ul`, `sk-assistant__sources`);
 			e.setAttribute(`aria-label`, n.sources);
-			for (let t of i) {
+			for (let t of a) {
 				let n = l(r, `li`), i = l(r, `a`, void 0, t.title);
 				i.href = t.href, n.append(i), e.append(n);
 			}
-			a.append(e);
+			s.append(e);
 		}
-		h.append(a), h.scrollTop = h.scrollHeight;
+		if (o && t.sendToTeam && n.sendToTeam) {
+			let e = l(r, `button`, `sk-assistant__escalate`, n.sendToTeam);
+			e.type = `button`, e.addEventListener(`click`, () => {
+				if (!t.sendToTeam) return;
+				e.disabled = !0, g.textContent = n.sending;
+				let r = new AbortController(), i = t.sendToTeam;
+				(async () => {
+					try {
+						let e = await i(o.question, { signal: r.signal });
+						g.textContent = n.sentToTeam ?? e.text, D(n.assistant, e.text);
+					} catch {
+						e.disabled = !1, g.textContent = n.error;
+					}
+				})();
+			}), s.append(e);
+		}
+		h.append(s), h.scrollTop = h.scrollHeight;
 	}, O = () => {
 		o.open || (T = r.activeElement, o.showModal(), b.focus());
 	}, k = () => {
 		E?.abort(), E = null, o.close();
 	};
 	return a.addEventListener(`click`, O), m.addEventListener(`click`, k), o.addEventListener(`keydown`, (e) => {
-		e.key === `Escape` && (e.preventDefault(), k());
+		if (e.key === `Escape`) {
+			e.preventDefault(), k();
+			return;
+		}
+		if (e.key !== `Tab`) return;
+		let t = [...o.querySelectorAll(`a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])`)];
+		if (t.length === 0) return;
+		let n = t[0], i = t[t.length - 1];
+		e.shiftKey && r.activeElement === n ? (e.preventDefault(), i?.focus()) : !e.shiftKey && r.activeElement === i && (e.preventDefault(), n?.focus());
 	}), o.addEventListener(`click`, (e) => {
 		e.target === o && k();
 	}), o.addEventListener(`close`, () => {
@@ -168,7 +192,7 @@ function f(e, t, n, { doc: r = e.ownerDocument } = {}) {
 					...e === `` ? {} : { email: e }
 				});
 				if (E !== i) return;
-				E = null, x.removeAttribute(`aria-disabled`), g.textContent = ``, D(n.assistant, a.text, a.sources);
+				E = null, x.removeAttribute(`aria-disabled`), g.textContent = ``, D(n.assistant, a.text, a.sources, a.fallbackToTeam ? { question: r } : void 0);
 			} catch {
 				if (E !== i) return;
 				E = null, x.removeAttribute(`aria-disabled`), g.textContent = n.error, b.value = r, b.focus();
