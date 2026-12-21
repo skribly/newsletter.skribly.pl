@@ -10,4 +10,5 @@ Canonical: https://tools.skribly.pl/.well-known/security.txt
 Canonical: https://dc.skribly.pl/.well-known/security.txt
 Canonical: https://projects.skribly.pl/.well-known/security.txt
 Canonical: https://agent.skribly.pl/.well-known/security.txt
+Canonical: https://skills.skribly.pl/.well-known/security.txt
 Policy: https://trust.skribly.pl/security/

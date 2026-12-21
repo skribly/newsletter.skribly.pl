@@ -3,8 +3,8 @@ var e = Math.PI * 2, t = 1e3 / 31, n = 7, r = (e, t, n) => Math.min(n, Math.max(
 	return n - Math.floor(n);
 };
 function o(e, t) {
-	e.beginPath(), e.moveTo(t[0], t[1]);
-	for (let n = 2; n < t.length; n += 2) e.lineTo(t[n], t[n + 1]);
+	e.beginPath();
+	for (let n = 0; n < t.length; n += 2) e.lineTo(t[n] ?? 0, t[n + 1] ?? 0);
 	e.closePath(), e.fill();
 }
 var s = () => (e) => {
@@ -218,7 +218,7 @@ var l = (t) => {
 		})), n = t.flatMap((e, n) => t.map((t, n) => ({
 			other: n,
 			far: Math.hypot(e.x - t.x, (e.y - t.y) * .6)
-		})).filter(({ other: e }) => e > n).sort((e, t) => e.far - t.far).slice(0, 3).map(({ other: e }) => [n, e]));
+		})).filter(({ other: e }) => e > n).toSorted((e, t) => e.far - t.far).slice(0, 3).map(({ other: e }) => [n, e]));
 		return ({ ctx: r, w: o, h: s, t: c, intro: l, pointer: u, colours: d }) => {
 			let f = t.map((e, t) => {
 				let n = o * e.x + Math.sin(c * .3 + t) * 16, r = s * e.y + Math.cos(c * .24 + t * 1.7) * 16, i = Math.exp(-(((n - u.x) ** 2 + (r - u.y) ** 2) / 220 ** 2)) * u.force;
@@ -227,9 +227,11 @@ var l = (t) => {
 					y: r + (u.y - r) * i * .16,
 					near: i
 				};
-			}), p = (e) => d.palette.length ? d.palette[e % d.palette.length] : d.accent;
+			}), p = (e) => d.palette[e % d.palette.length] ?? d.accent;
 			n.forEach(([t, o], s) => {
-				let u = f[t], m = f[o], h = {
+				let u = f[t], m = f[o];
+				if (!u || !m) return;
+				let h = {
 					x: (u.x + m.x) / 2,
 					y: (u.y + m.y) / 2 - Math.abs(u.x - m.x) * .22
 				}, g = i(l * 2 - s / n.length * .9);
@@ -243,7 +245,9 @@ var l = (t) => {
 					r.globalAlpha = g * (1 - t / 9), r.beginPath(), r.arc(i * i * u.x + 2 * i * n * h.x + n * n * m.x, i * i * u.y + 2 * i * n * h.y + n * n * m.y, 4 - t * .32, 0, e), r.fill();
 				}
 			}), t.forEach((e, n) => {
-				let a = f[n], o = e.size * i(l * 2 - n / t.length) * (1 + a.near * .6);
+				let a = f[n];
+				if (!a) return;
+				let o = e.size * i(l * 2 - n / t.length) * (1 + a.near * .6);
 				r.fillStyle = p(n), r.globalAlpha = .2, r.beginPath(), r.roundRect(a.x - o * 1.9, a.y - o * 1.9, o * 3.8, o * 3.8, o * .8), r.fill(), r.globalAlpha = 1, r.beginPath(), r.roundRect(a.x - o, a.y - o, o * 2, o * 2, o * .45), r.fill();
 			});
 		};
@@ -312,14 +316,14 @@ var l = (t) => {
 			for (let r = 0; r * f < s + f; r += 1) {
 				let s = r * f + f / 2, p = f * .5;
 				t.font = `600 ${p}px ui-monospace, Menlo, monospace`;
-				let m = p * .6, h = Array.from({ length: 9 }, (e, t) => n[(r * 5 + t * 3) % n.length]), g = h.map((e) => (e.length + 3) * m), _ = g.reduce((e, t) => e + t, 0), v = (c * (14 + a(r, 1) * 22) + a(r, 2) * _) % _, y = (r % 2 ? v : -v) - (r % 2 ? _ : 0);
+				let m = p * .6, h = Array.from({ length: 9 }, (e, t) => n[(r * 5 + t * 3) % n.length] ?? ``), g = h.map((e) => (e.length + 3) * m), _ = g.reduce((e, t) => e + t, 0), v = (c * (14 + a(r, 1) * 22) + a(r, 2) * _) % _, y = (r % 2 ? v : -v) - (r % 2 ? _ : 0);
 				for (let n = 0; y < o; n += 1) {
-					let o = g[n % h.length];
-					if (y + o > 0) {
-						let f = Math.exp(-(((y + o / 2 - u.x) / 160) ** 2 + ((s - u.y) / 70) ** 2)) * u.force, p = Math.max(0, Math.sin(c * .6 + a(r, n % h.length) * e)) ** 8, m = Math.max(f, p);
+					let f = g[n % h.length] ?? o;
+					if (y + f > 0) {
+						let o = Math.exp(-(((y + f / 2 - u.x) / 160) ** 2 + ((s - u.y) / 70) ** 2)) * u.force, p = Math.max(0, Math.sin(c * .6 + a(r, n % h.length) * e)) ** 8, m = Math.max(o, p);
 						t.fillStyle = m > .35 ? d.accent : d.line, t.globalAlpha = (.45 + m * .55) * i(l * 2 - r / 20), t.fillText(`/${h[n % h.length]}`, y, s);
 					}
-					y += o;
+					y += f;
 				}
 			}
 		};
@@ -357,7 +361,7 @@ var l = (t) => {
 };
 function m(e) {
 	let t = getComputedStyle(e), n = document.createElement(`i`);
-	e.parentElement.append(n);
+	e.after(n);
 	let r = (e.dataset.palette ?? ``).split(` `).filter(Boolean).map((e) => (n.style.color = `var(--sk-${e})`, getComputedStyle(n).color));
 	return n.remove(), {
 		line: t.color,
