@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Claude Opus 5.6 i Sonnet 5.6 trafiają do Claude Code</title><link>https://newsletter.skribly.pl/pl/wydania/0033-daily-2026-12-22/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0033-daily-2026-12-22/</guid><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Narzędzia</category><description>W wydaniu Claude Code v2.1.354 zadebiutowały modele Claude Opus 5.6 oraz Claude Sonnet 5.6 z oknem kontekstu 1M jako nowe domyślne wersje.</description><content:encoded><![CDATA[<p>W wydaniu Claude Code v2.1.354 zadebiutowały modele Claude Opus 5.6 oraz Claude Sonnet 5.6 z oknem kontekstu 1M jako nowe domyślne wersje.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Claude Opus 5.6 i Sonnet 5.6 trafiają do Claude Code</h2>
+<h3>Claude Code dodaje Claude Opus 5.6 oraz Sonnet 5.6</h3>
+<p>Wydanie Claude Code v2.1.354 wprowadza modele Claude Opus 5.6 i Claude Sonnet 5.6 z oknem kontekstu wynoszącym 1M. Oba modele stały się domyślnymi wersjami Opus i Sonnet w większości planów oraz u większości dostawców.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354">Claude Code releases: v2.1.354</a></p>
+<h2>W skrócie</h2>
+<h3>Claude Opus 5.6 i Sonnet 5.6 ogólnie dostępne w Copilot</h3>
+<p>Najnowsze modele Anthropic, Claude Opus 5.6 oraz Claude Sonnet 5.6, osiągnęły ogólną dostępność w GitHub Copilot. Programiści mogą korzystać z obu modeli bezpośrednio w asystencie programowania.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/">GitHub Changelog: Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</a></p>
+<h3>OpenAI GPT-Ada w fazie private preview w GitHub Copilot</h3>
+<p>Model GPT-Ada od OpenAI jest już dostępny w fazie private preview w GitHub Copilot. Dostęp został na ten moment ograniczony do wybranej grupy klientów.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/">GitHub Changelog: GPT-Ada is now in private preview for GitHub Copilot</a></p>
+<h3>GitHub dodaje webhook dla zakończonych analiz SARIF</h3>
+<p>GitHub wprowadził webhook code_scanning_analysis wysyłający zdarzenie po zakończeniu przetwarzania pliku SARIF. Pozwala to sprawdzić status analizy kodu bez konieczności ciągłego odpytywania API.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/">GitHub Changelog: Code scanning webhook for completed SARIF uploads</a></p>
+<h3>OpenCode wydaje wersję testową klienta opencode-native</h3>
+<p>Wydanie opencode-native 0.1.0-preview.7 wprowadza nowego klienta terminalowego dla OpenCode napisanego w języku Rust. Działa on tak samo jak dotychczasowe TUI, zawiera dołączony serwer i został przetestowany na systemie Linux x64, a pakiety przygotowano też dla macOS, Windows i Linux arm64.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7">OpenCode releases: opencode-native 0.1.0-preview.7</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0033-daily-2026-12-22/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Skribly AI News: Claude Code, Gemini Helium i Ollama</title><link>https://newsletter.skribly.pl/pl/wydania/0032-daily-2026-12-19/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0032-daily-2026-12-19/</guid><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Narzędzia</category><category>Open source</category><category>Modele</category><description>Ostatnie aktualizacja wprowadzają nowe funkcje do Claude Code, Gemini Helium do GitHub Copilot oraz lokalne wsparcie dla agentów przeglądarkowych w Ollama.</description><content:encoded><![CDATA[<p>Ostatnie aktualizacja wprowadzają nowe funkcje do Claude Code, Gemini Helium do GitHub Copilot oraz lokalne wsparcie dla agentów przeglądarkowych w Ollama.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Skribly AI News: Claude Code, Gemini Helium i Ollama</h2>

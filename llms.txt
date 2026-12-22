@@ -13,6 +13,7 @@ A short digest every morning, written automatically from the sources, and a week
 
 ## Issues
 
+- [Issue 33: Claude Opus 5.6 and Sonnet 5.6 Arrive in Claude Code](https://newsletter.skribly.pl/issues/0033-daily-2026-12-22/): Claude Code v2.1.354 brings Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 as default models with 1M context windows. Polish: https://newsletter.skribly.pl/pl/wydania/0033-daily-2026-12-22/
 - [Issue 32: Skribly AI News: Claude Code, Gemini Helium & Ollama](https://newsletter.skribly.pl/issues/0032-daily-2026-12-19/): Recent updates bring new features to Claude Code, Gemini Helium to GitHub Copilot, and local support for browser agents in Ollama. Polish: https://newsletter.skribly.pl/pl/wydania/0032-daily-2026-12-19/
 - [Issue 31: MolmoWeb2 in Ollama and New MCP Updates](https://newsletter.skribly.pl/issues/0031-daily-2026-12-18/): Ai2's MolmoWeb2 browser agent family is now supported locally in Ollama. Developers can run open models ranging from 2B to 27B parameters to automate web actions directly from screenshots. Polish: https://newsletter.skribly.pl/pl/wydania/0031-daily-2026-12-18/
 - [Issue 30: GitHub Copilot is now GA in Xcode](https://newsletter.skribly.pl/issues/0030-daily-2026-12-17/): GitHub Copilot is now generally available directly inside Xcode 27.3. Developers can use its agentic coding capabilities without installing a beta version. Polish: https://newsletter.skribly.pl/pl/wydania/0030-daily-2026-12-17/
