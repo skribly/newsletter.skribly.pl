@@ -5,9 +5,32 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>New OpenAI Codex and OpenCode Updates</title><link>https://newsletter.skribly.pl/issues/0034-daily-2026-12-23/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0034-daily-2026-12-23/</guid><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Models</category><category>Tools</category><description>This digest covers new features in OpenAI Codex, persistent mode updates in OpenCode, and security enhancements from Google DeepMind and GitHub.</description><content:encoded><![CDATA[<p>This digest covers new features in OpenAI Codex, persistent mode updates in OpenCode, and security enhancements from Google DeepMind and GitHub.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>New OpenAI Codex and OpenCode Updates</h2>
+<h3>OpenAI Codex 0.180.0</h3>
+<p>The latest OpenAI Codex release introduces the ability to set reasoning effort using the --effort flag in codex exec and codex review. Local runs now also support --verbosity and --reasoning-summary parameters. Additionally, users can directly control the service tier, approval reviewer, web search, and memory reads from the local codex exec command.</p>
+<p>Source: <a href="https://github.com/openai/codex/releases/tag/rust-v0.180.0">OpenAI Codex releases: 0.180.0</a></p>
+<h2>In brief</h2>
+<h3>OpenCode v2.6.7</h3>
+<p>The OpenCode release brings persistent mode to more models, making the variant available on Responses API models that support it. This keeps the agent working through a task to a verified result. Users can also export full session transcripts as Markdown or JSON.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.7">OpenCode releases: v2.6.7</a></p>
+<h3>opencode-native 0.1.0-preview.8</h3>
+<p>A new preview terminal client for OpenCode written in Rust has been released. It looks and works like the opencode TUI and uses the same included server. This preview has been run on Linux x64, with macOS, Windows, and Linux arm64 builds prepared similarly.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8">OpenCode releases: opencode-native 0.1.0-preview.8</a></p>
+<h3>Real-time security oversight for AI agents</h3>
+<p>Google DeepMind published an early assessment of its built-in security oversight agent. The post discusses bringing real-time security monitoring to AI agents.</p>
+<p>Source: <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind Blog: Bringing real-time security oversight to AI agents</a></p>
+<h3>GitHub public monitoring alerts</h3>
+<p>GitHub secret scanning public monitoring now adds alerts for generic patterns. In your enterprise public monitoring view, you can see alerts for secrets not tied to a specific provider, such as private keys and database connection strings.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/">GitHub Changelog: Public monitoring adds alerts for generic patterns</a></p>
+<h3>ChatGPT for Financial Services updates</h3>
+<p>OpenAI announced the new ChatGPT for Financial Services powered by GPT-6.3 Astra. The update includes stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>
+<p>Source: <a href="https://openai.com/index/chatgpt-financial-services-updates">OpenAI News: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0034-daily-2026-12-23/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>Claude Opus 5.6 and Sonnet 5.6 Arrive in Claude Code</title><link>https://newsletter.skribly.pl/issues/0033-daily-2026-12-22/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0033-daily-2026-12-22/</guid><pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Tools</category><description>Claude Code v2.1.354 brings Anthropic&#39;s Claude Opus 5.6 and Claude Sonnet 5.6 as default models with 1M context windows.</description><content:encoded><![CDATA[<p>Claude Code v2.1.354 brings Anthropic&#39;s Claude Opus 5.6 and Claude Sonnet 5.6 as default models with 1M context windows.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>Claude Opus 5.6 and Sonnet 5.6 Arrive in Claude Code</h2>
