@@ -1,4 +1,4 @@
-import { n as e } from "./strings.CgUJPitm.js";
+import { n as e } from "./strings.C1POu10y.js";
 var t = class extends Error {
 	name = `AskSkriblyError`;
 	status;
