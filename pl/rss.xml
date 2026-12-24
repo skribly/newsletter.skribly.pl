@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/pl/</link>
 <description>Wiadomości z AI, które warto przeczytać, i nowości w Skribly, co rano i co tydzień, ze źródłem pod każdą wiadomością.</description>
 <language>pl-PL</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/pl/</link></image>
+<item><title>Preview opencode-native i nowości w narzędziach AI</title><link>https://newsletter.skribly.pl/pl/wydania/0035-daily-2026-12-24/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0035-daily-2026-12-24/</guid><pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Open source</category><category>Narzędzia</category><category>Badania</category><description>Projekt OpenCode zaprezentował opencode-native, nowego klienta terminalowego napisanego w Rust i udostępnionego w wersji preview.</description><content:encoded><![CDATA[<p>Projekt OpenCode zaprezentował opencode-native, nowego klienta terminalowego napisanego w Rust i udostępnionego w wersji preview.</p>
+<p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
+<h2>Preview opencode-native i nowości w narzędziach AI</h2>
+<h3>OpenCode publikuje wersję preview opencode-native</h3>
+<p>opencode-native to nowy klient terminalowy dla OpenCode napisany w języku Rust. Wygląda i działa jak opencode TUI oraz korzysta z tego samego serwera, który dołączono do pobrania. Wersja preview została uruchomiona na systemie Linux x64, a pełny zestaw testów działa na systemach Linux i Windows w CI.</p>
+<p>Źródło: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9">OpenCode releases: opencode-native 0.1.0-preview.9</a></p>
+<h2>W skrócie</h2>
+<h3>Claude Code v2.1.358 usprawnia tryb auto na Windowsie</h3>
+<p>W Claude Code v2.1.358 usprawniono tryb auto na systemie Windows. Program sprawdza teraz polecenia rm w Git Bash, gdy cel nie jest bezpośrednio rozpisany, jak cd out &amp;&amp; rm -rf *, zamiast dopytywać lub odmawiać wykonania.</p>
+<p>Źródło: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358">Claude Code releases: v2.1.358</a></p>
+<h3>Ollama v0.40.26 aktualizuje runner, streaming i parsery</h3>
+<p>W Ollama v0.40.26 odizolowano test pamięci podręcznej scoring scratch w mlxrunner od obciążenia pamięci hosta. Dla openai dodano buforowanie strumieniowanego tekstu oraz wnioskowania z Responses API według elementów. Ponadto parsery zachowują teraz jawne wywołania Glimmer do niezadeklarowanych narzędzi.</p>
+<p>Źródło: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1">Ollama releases: v0.40.26</a></p>
+<h3>Secret scanning na GitHubie dodaje CrowdStrike i GoDaddy</h3>
+<p>GitHub rozszerzył zakres wykrywania w ramach funkcji secret scanning. Aktualizacja wprowadza detektory dla usług CrowdStrike oraz GoDaddy.</p>
+<p>Źródło: <a href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/">GitHub Changelog: Secret scanning adds CrowdStrike and GoDaddy detectors</a></p>
+<h3>Google Research o przekształcaniu widm NMR w struktury</h3>
+<p>Google Research przedstawiło publikację w kategorii General Science. Praca skupia się na przekształcaniu surowych widm NMR w precyzyjne struktury molekularne.</p>
+<p>Źródło: <a href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/">Google Research Blog: Transforming raw NMR spectra into precise molecular structures</a></p>
+<p><a href="https://newsletter.skribly.pl/pl/wydania/0035-daily-2026-12-24/">Czytaj całe wydanie</a></p>]]></content:encoded></item>
 <item><title>Nowe aktualizacje OpenAI Codex i OpenCode</title><link>https://newsletter.skribly.pl/pl/wydania/0034-daily-2026-12-23/</link><guid isPermaLink="true">https://newsletter.skribly.pl/pl/wydania/0034-daily-2026-12-23/</guid><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate><category>Agenci</category><category>Modele</category><category>Narzędzia</category><description>Ten przegląd omawia nowe funkcje w OpenAI Codex, aktualizacje trybu trwałego w OpenCode oraz ulepszenia bezpieczeństwa od Google DeepMind i GitHub.</description><content:encoded><![CDATA[<p>Ten przegląd omawia nowe funkcje w OpenAI Codex, aktualizacje trybu trwałego w OpenCode oraz ulepszenia bezpieczeństwa od Google DeepMind i GitHub.</p>
 <p><em>Codzienny przegląd, napisany automatycznie ze źródeł; zanim na nim polegasz, zajrzyj do źródła</em></p>
 <h2>Nowe aktualizacje OpenAI Codex i OpenCode</h2>

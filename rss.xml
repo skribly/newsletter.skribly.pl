@@ -5,9 +5,29 @@
 <link>https://newsletter.skribly.pl/</link>
 <description>AI news worth reading and what is new in Skribly, every morning and every week, with a source under every item.</description>
 <language>en-GB</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 <atom:link href="https://newsletter.skribly.pl/rss.xml" rel="self" type="application/rss+xml"/>
 <image><url>https://newsletter.skribly.pl/icon-192.png</url><title>Skribly Newsletter</title><link>https://newsletter.skribly.pl/</link></image>
+<item><title>opencode-native Preview and AI Dev Tool Updates</title><link>https://newsletter.skribly.pl/issues/0035-daily-2026-12-24/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0035-daily-2026-12-24/</guid><pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Open source</category><category>Tools</category><category>Research</category><description>OpenCode has introduced opencode-native, a new Rust-based terminal client available as a preview.</description><content:encoded><![CDATA[<p>OpenCode has introduced opencode-native, a new Rust-based terminal client available as a preview.</p>
+<p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
+<h2>opencode-native Preview and AI Dev Tool Updates</h2>
+<h3>OpenCode releases opencode-native preview</h3>
+<p>opencode-native is a new terminal client for OpenCode written in Rust. It looks and works like the opencode TUI and uses the same server, which comes included in the download. This preview has been run on Linux x64, and the full test suite runs on Linux and Windows in CI.</p>
+<p>Source: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9">OpenCode releases: opencode-native 0.1.0-preview.9</a></p>
+<h2>In brief</h2>
+<h3>Claude Code v2.1.358 improves auto mode on Windows</h3>
+<p>Claude Code v2.1.358 improves auto mode on Windows. The client now checks rm commands in Git Bash when the target is not explicitly written out, such as cd out &amp;&amp; rm -rf *, instead of asking or refusing.</p>
+<p>Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358">Claude Code releases: v2.1.358</a></p>
+<h3>Ollama v0.40.26 updates runner, streaming, and parsers</h3>
+<p>Ollama v0.40.26 isolates the mlxrunner scoring scratch cache test from host memory pressure. For openai, it buffers streamed Responses API text and reasoning by item. Additionally, parsers now preserve explicit Glimmer calls to undeclared tools.</p>
+<p>Source: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1">Ollama releases: v0.40.26</a></p>
+<h3>GitHub secret scanning adds CrowdStrike and GoDaddy</h3>
+<p>GitHub has expanded the detection coverage of secret scanning. The update introduces detectors for CrowdStrike and GoDaddy.</p>
+<p>Source: <a href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/">GitHub Changelog: Secret scanning adds CrowdStrike and GoDaddy detectors</a></p>
+<h3>Google Research on turning NMR spectra into structures</h3>
+<p>Google Research shared work in the General Science category. The study focuses on transforming raw NMR spectra into precise molecular structures.</p>
+<p>Source: <a href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/">Google Research Blog: Transforming raw NMR spectra into precise molecular structures</a></p>
+<p><a href="https://newsletter.skribly.pl/issues/0035-daily-2026-12-24/">Read the whole issue</a></p>]]></content:encoded></item>
 <item><title>New OpenAI Codex and OpenCode Updates</title><link>https://newsletter.skribly.pl/issues/0034-daily-2026-12-23/</link><guid isPermaLink="true">https://newsletter.skribly.pl/issues/0034-daily-2026-12-23/</guid><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate><category>Agents</category><category>Models</category><category>Tools</category><description>This digest covers new features in OpenAI Codex, persistent mode updates in OpenCode, and security enhancements from Google DeepMind and GitHub.</description><content:encoded><![CDATA[<p>This digest covers new features in OpenAI Codex, persistent mode updates in OpenCode, and security enhancements from Google DeepMind and GitHub.</p>
 <p><em>Daily digest, written automatically from the sources; read the source before you rely on it</em></p>
 <h2>New OpenAI Codex and OpenCode Updates</h2>
