@@ -113,7 +113,7 @@ function b(e, n = {}) {
 }
 var x = null;
 function S(i, p = window, m = {}) {
-	let g = p.document, v = t(_(g), m), b = y(i).map(te), S = Math.max(0, b.findIndex((e) => e.image === i)), C = b.length, w = r, T = new Map(), E = null, D = 0, O = 0;
+	let g = p.document, v = t(_(g), m), b = y(i).map(te), S = Math.max(0, b.findIndex((e) => e.image === i)), C = b.length, w = r, T = new Map(), E = null, D = 0, O = !1;
 	x?.close();
 	let k = g.createElement(`dialog`);
 	k.className = `sk-lightbox`, k.setAttribute(`aria-label`, v.lightboxDialog);
@@ -178,7 +178,7 @@ function S(i, p = window, m = {}) {
 		let t = f(S, e, C);
 		t !== S && Y(t);
 	}, Z = (e) => {
-		if (O = Date.now(), w.scale > 1) J(r);
+		if (w.scale > 1) J(r);
 		else {
 			let { stage: t, fitted: n } = K();
 			J(o(r, 2.5, q(e), t, n));
@@ -250,12 +250,12 @@ function S(i, p = window, m = {}) {
 						return;
 					}
 				}
-				!t.moved && e.target === L ? k.close() : !t.moved && e.pointerType !== `mouse` && (e.timeStamp - D < 320 ? (D = 0, Z(e)) : D = e.timeStamp);
+				!t.moved && e.target === L ? k.close() : t.moved || (e.pointerType === `mouse` ? O = !0 : e.timeStamp - D < 320 ? (D = 0, Z(e)) : D = e.timeStamp);
 			}
 		}
 	};
-	return L.addEventListener(`pointerup`, $), L.addEventListener(`pointercancel`, $), L.addEventListener(`dblclick`, (e) => {
-		Date.now() - O > 500 && Z(e);
+	return L.addEventListener(`pointerup`, $), L.addEventListener(`pointercancel`, $), L.addEventListener(`click`, (e) => {
+		O && e.detail < 2 && Z(e), O = !1;
 	}), k.addEventListener(`keydown`, (e) => {
 		if (e.altKey || e.ctrlKey || e.metaKey) return;
 		let t = w.scale > 1, { stage: i, fitted: a } = K();

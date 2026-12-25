@@ -207,7 +207,7 @@ var a = (e) => ({
 	en: `https://${e}.${n}/`,
 	pl: `https://${e}.${n}/pl/`
 });
-t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.feedback, a(`feedback`);
+a(`help`), a(`blog`), t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.feedback, a(`feedback`);
 var o = (e, t) => {
 	let { name: n, short: r, tag: i, url: a } = s(e);
 	return {
@@ -225,7 +225,7 @@ o(`skribly`, {}), o(`agent`, {
 	version: `1.2.0`
 }), o(`skills`, {
 	status: `released`,
-	version: `0.4.0`
+	version: `0.5.0`
 }), `${r}`, `${r}`, o(`tracker`, {
 	status: `live`,
 	tag: {

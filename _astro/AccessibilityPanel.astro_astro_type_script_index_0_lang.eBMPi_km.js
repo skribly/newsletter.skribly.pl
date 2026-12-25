@@ -1,4 +1,4 @@
-import { a as e, i as t, n, r, t as i } from "./cookie.CZzJ5AcN.js";
+import { a as e, i as t, n, r, t as i } from "./cookie.B6C4YxRu.js";
 import { t as a } from "./motion.DMAhcwwu.js";
 var o = `sk-a11y`, s = [
 	100,
